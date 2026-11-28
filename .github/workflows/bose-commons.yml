@@ -1,0 +1,28 @@
+name: Bose Commons media
+on:
+  push:
+    branches: [bose-vo]
+    paths: ["bose-vo/fetch_commons.py", ".github/workflows/bose-commons.yml"]
+permissions:
+  contents: write
+defaults:
+  run:
+    working-directory: bose-vo
+jobs:
+  commons:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Fetch licence-filtered Commons candidates
+        run: python fetch_commons.py
+      - name: Commit manifest and files back to the branch
+        working-directory: .
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f bose-vo/commons
+          git commit -m "Commons candidates [skip ci]" || echo "nothing to commit"
+          git pull --rebase origin ${{ github.ref_name }}
+          git push origin HEAD:${{ github.ref_name }}

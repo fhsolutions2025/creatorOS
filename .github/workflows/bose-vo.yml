@@ -8,7 +8,7 @@ on:
         default: ""
   push:
     branches: [bose-vo]
-    paths: ["bose-vo/**", ".github/workflows/bose-vo.yml"]
+    paths: ["bose-vo/segments*.json", "bose-vo/generate_vo.py", "bose-vo/assemble_vo.py", ".github/workflows/bose-vo.yml"]
 permissions:
   contents: write
 defaults:
@@ -37,14 +37,11 @@ jobs:
         run: |
           python generate_vo.py segments_hi.json audio_hi ${{ github.event.inputs.only }}
           python assemble_vo.py segments_hi.json audio_hi wav_hi _hi
-      - name: Commons images and audio (licence-filtered candidates)
-        run: python fetch_commons.py
-        continue-on-error: true
       - name: Commit outputs back to the branch
         working-directory: .
         run: |
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
-          git add -f bose-vo/audio bose-vo/wav bose-vo/audio_hi bose-vo/wav_hi bose-vo/narration*.wav bose-vo/timeline*.json bose-vo/cue_sheet*.csv bose-vo/commons || true
+          git add -f bose-vo/audio bose-vo/wav bose-vo/audio_hi bose-vo/wav_hi bose-vo/narration*.wav bose-vo/timeline*.json bose-vo/cue_sheet*.csv
           git commit -m "VO + Commons assets from Action [skip ci]" || echo "nothing to commit"
           git push origin HEAD:${{ github.ref_name }}

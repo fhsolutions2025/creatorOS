@@ -52,7 +52,7 @@ for kind, queries, cap, maxb in (("image", IMG_Q, 3, 8_000_000), ("audio", AUD_Q
                 seen.add(title); taken += 1
                 url = ii.get("thumburl") if kind == "image" else ii.get("url")
                 ext = os.path.splitext(urllib.parse.urlparse(url).path)[1] or (".jpg" if kind == "image" else ".ogg")
-                fn = f"commons/{kind}s/{len(manifest):03d}_{re.sub(r'[^A-Za-z0-9]+','_',title[5:])[:50]}{ext}"
+                fn = f"commons/{"images" if kind == "image" else "audio"}/{len(manifest):03d}_{re.sub(r'[^A-Za-z0-9]+','_',title[5:])[:50]}{ext}"
                 open(fn, "wb").write(get(url, True)); rec["file"] = fn; time.sleep(1)
             manifest.append(rec)
         print(f"{kind} '{q}': accepted {taken}")
