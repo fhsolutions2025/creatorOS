@@ -15,8 +15,17 @@ v = d["voice"]
 out = pathlib.Path(OUTD); out.mkdir(exist_ok=True)
 only = set(sys.argv[3:])
 
+def cached(seg):
+    j, m = out / f"{seg['id']}.json", out / f"{seg['id']}.mp3"
+    if j.exists() and m.exists():
+        o = json.load(open(j))
+        return o.get("tts") == seg["tts"] and o.get("voice") == v and not only
+    return False
+
 async def synth(seg, tries=3):
     last = None
+    if cached(seg):
+        print(f"{seg['id']}: unchanged, kept"); return
     for attempt in range(1, tries + 1):
         try:
             comm = edge_tts.Communicate(seg["tts"], v["id"], rate=v["rate"], pitch=v["pitch"],
