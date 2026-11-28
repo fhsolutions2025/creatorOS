@@ -2,3 +2,5 @@ bose-vo/build/
 bose-vo/out/
 bose-vo/mix*.wav
 bose-vo/__pycache__/
+build_hg/
+mix_hg.wav
