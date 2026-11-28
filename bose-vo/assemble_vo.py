@@ -2,7 +2,7 @@
 """Cues -> 48 kHz WAV, trim silence (keep natural edges), match loudness, insert scripted pauses,
 write narration.wav, timeline.json (absolute word times) and cue_sheet.csv. Needs ffmpeg + numpy + scipy.
 Run from the project folder after audio/segNN.mp3 + segNN.json exist."""
-import csv, json, pathlib, subprocess
+import csv, json, pathlib, subprocess, sys
 import numpy as np
 from scipy.io import wavfile
 
@@ -11,8 +11,12 @@ TARGET_RMS_DB = -20.0     # active-speech RMS target
 PEAK_CEIL_DB = -1.5
 THRESH_DB = -45.0         # silence threshold for trimming
 PAD_IN, PAD_OUT = 0.06, 0.12  # keep this much natural air at the edges (s)
-d = json.load(open("segments.json"))
-a = pathlib.Path("audio"); w = pathlib.Path("wav"); w.mkdir(exist_ok=True)
+SEGF = sys.argv[1] if len(sys.argv) > 1 else "segments.json"
+AD = sys.argv[2] if len(sys.argv) > 2 else "audio"
+WD = sys.argv[3] if len(sys.argv) > 3 else "wav"
+SUF = sys.argv[4] if len(sys.argv) > 4 else ""
+d = json.load(open(SEGF))
+a = pathlib.Path(AD); w = pathlib.Path(WD); w.mkdir(exist_ok=True)
 db = lambda x: 20 * np.log10(max(x, 1e-9))
 
 pieces, timeline, rows, t = [], [], [], 0.0
@@ -43,8 +47,8 @@ for seg in d["segments"]:
     t += dur + seg["pause_after"]
 
 nar = np.concatenate(pieces)
-wavfile.write("narration.wav", SR, (np.clip(nar, -1, 1) * 32767).astype(np.int16))
-json.dump({"total": round(t, 3), "segments": timeline}, open("timeline.json", "w"), indent=2)
-with open("cue_sheet.csv", "w", newline="") as f:
+wavfile.write(f"narration{SUF}.wav", SR, (np.clip(nar, -1, 1) * 32767).astype(np.int16))
+json.dump({"total": round(t, 3), "segments": timeline}, open(f"timeline{SUF}.json", "w"), indent=2)
+with open(f"cue_sheet{SUF}.csv", "w", newline="") as f:
     cw = csv.writer(f); cw.writerow(["file", "exact words", "start_s", "end_s", "on-screen action"]); cw.writerows(rows)
-print(f"narration.wav {t:.1f}s; per-cue gains dB: " + ", ".join(str(s['gain_db']) for s in timeline))
+print(f"narration{SUF}.wav {t:.1f}s; per-cue gains dB: " + ", ".join(str(s['gain_db']) for s in timeline))

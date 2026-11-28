@@ -2,16 +2,18 @@
 """Synthesise each cue with edge-tts (Microsoft Edge neural voice) and save MP3 + word-level timings.
 
 Needs network (Microsoft speech service), so it runs in GitHub Actions, not in the offline sandbox.
-Usage: python generate_vo.py [seg01 seg05 ...]   (no args = all cues)
+Usage: python generate_vo.py [segments.json] [outdir] [seg01 seg05 ...]   (no ids = all cues)
 """
 import asyncio, json, pathlib, sys
 import edge_tts
 
 TICKS = 1e7  # edge-tts offsets/durations are 100 ns ticks
-d = json.load(open("segments.json"))
+SEGF = sys.argv[1] if len(sys.argv) > 1 else "segments.json"
+OUTD = sys.argv[2] if len(sys.argv) > 2 else "audio"
+d = json.load(open(SEGF))
 v = d["voice"]
-out = pathlib.Path("audio"); out.mkdir(exist_ok=True)
-only = set(sys.argv[1:])
+out = pathlib.Path(OUTD); out.mkdir(exist_ok=True)
+only = set(sys.argv[3:])
 
 async def synth(seg, tries=3):
     last = None

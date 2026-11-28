@@ -1,0 +1,4 @@
+bose-vo/build/
+bose-vo/out/
+bose-vo/mix*.wav
+bose-vo/__pycache__/

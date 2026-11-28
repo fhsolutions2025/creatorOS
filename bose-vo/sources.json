@@ -1,46 +1,266 @@
 {
   "facts": [
-    {"id": "f01", "scene": "title", "claim": "Japan announced its surrender on 15 August 1945; Bose died three days later, on 18 August.", "url": ["https://www.taipeitimes.com/News/feat/archives/2026/08/16/2003862564", "https://www.newslaundry.com/2016/02/03/netaji-files-what-happened-to-subhash-chandra-bose"]},
-    {"id": "f02", "scene": "title", "claim": "Bose, INA leader, boarded a Japanese bomber at Taipei intending to reach Manchuria (flight bound for Dairen).", "url": ["https://testbook.com/amp/important-days/subhas-chandra-bose-plane-crash-on-august-18-1945", "https://thewire.in/history/netaji-subhas-chandra-bose-japan-plane-crash"]},
-    {"id": "f03", "scene": "crash", "claim": "The bomber crashed at Taihoku (Taipei), Japanese-held Taiwan, on the afternoon of 18 August 1945; take-off reported about 2-2.30 pm.", "url": ["https://en.wikipedia.org/wiki/Death_of_Subhas_Chandra_Bose", "https://www.newslaundry.com/2016/02/03/netaji-files-what-happened-to-subhash-chandra-bose", "https://aviation-safety.net/wikibase/174571"]},
-    {"id": "f04", "scene": "crash", "claim": "Bose died of third-degree burns in Taihoku Military Hospital, between 1900 and 2000 local time per the British Figgess report.", "url": ["https://en.wikipedia.org/wiki/Death_of_Subhas_Chandra_Bose", "https://thewire.in/history/netaji-subhas-chandra-bose-disappearnce-part-one"]},
-    {"id": "f05", "scene": "aftermath", "claim": "Japanese radio broadcast his death on 23 August 1945; ashes reached Tokyo on 7 September and were handed to Renkoji's head priest.", "url": ["https://www.newslaundry.com/2016/02/03/netaji-files-what-happened-to-subhash-chandra-bose", "https://www.everand.com/article/435657460/Cdata-Did-Indian-War-Hero-Subhas-Chandra-Bose-Die-In-Taiwan-Dna-Test-May-Give-Answers"]},
-    {"id": "f06", "scene": "aftermath", "claim": "Some Indians did not believe the crash happened and expected Bose to return.", "url": ["https://en.wikipedia.org/wiki/Death_of_Subhas_Chandra_Bose", "https://thewire.in/history/netaji-subhas-chandra-bose-disappearnce-part-one"]},
-    {"id": "f07", "scene": "inquiries", "claim": "Shah Nawaz Committee (April 1956) and Khosla Commission (1970) concluded Bose died in an air crash; his elder brother Suresh Chandra Bose, a Shah Nawaz member, filed a dissent.", "url": ["https://eparlib.sansad.in/bitstream/123456789/449757/1/62819.pdf", "https://amp.scroll.in/article/756493/scroll_in", "https://www.newslaundry.com/2016/02/03/netaji-files-what-happened-to-subhash-chandra-bose"]},
-    {"id": "f08", "scene": "inquiries", "claim": "Mukherjee Commission (set up 1999, report 2005) concluded he did not die in the crash; Government of India did not agree with / rejected its findings.", "url": ["https://www.mha.gov.in/MHA1/Par2017/pdfs/par2013-pdfs/ls-070513/6543.pdf", "https://theprint.in/india/no-hurdle-from-renkoji-priests-to-transfer-netajis-remains-boses-kin-renew-return-plea/2458347", "https://testbook.com/amp/important-days/subhas-chandra-bose-plane-crash-on-august-18-1945"]},
-    {"id": "f09", "scene": "ashes", "claim": "Bose's relatives have repeatedly called for DNA testing of the ashes at Renkoji temple, Tokyo.", "url": ["https://www.scmp.com/week-asia/politics/article/3037924/did-indian-war-hero-subhas-chandra-bose-die-taiwan-dna-test-may", "https://theprint.in/india/netajis-daughter-says-shell-soon-approach-india-japan-for-dna-test-of-ashes-at-renkoji/1087836"]},
-    {"id": "f10", "scene": "ashes", "claim": "The Justice Vishnu Sahai Commission (UP) reported that it could not be ascertained that Gumnami Baba (Bhagwanji, d. 1985, Faizabad) was Bose, and portrayed him as a follower.", "url": ["https://www.lokmattimes.com/national/gumnami-baba-was-not-netaji-subhash-chandra-bose-report/amp/", "https://www.deccanherald.com/india/many-similarities-but-gumnami-baba-not-netaji-panel-787628.html", "https://www.dtnext.in/news/national/sahai-commission-starts-probe-into-gumnami-baba"]},
-    {"id": "f11", "scene": "outro", "claim": "India declassified and released 100 Netaji files on 23 January 2016; a minister said the government held only circumstantial evidence, not direct evidence, about his death.", "url": ["https://nationalarchives.nic.in/en/online-records-national-archives-india/netaji-papers", "https://dawn.com/news/1234963"]},
-    {"id": "f12", "scene": "outro", "claim": "Most accounts and biographies place Bose's death in the Taipei crash; the Mukherjee finding and survivor-testimony disputes keep the question argued.", "url": ["https://amp.scroll.in/article/869642/scroll_in", "https://thewire.in/history/netaji-subhas-chandra-bose-disappearnce-part-one"]}
+    {
+      "id": "f01",
+      "scene": "title",
+      "claim": "Japan announced its surrender on 15 August 1945; Bose died three days later, on 18 August.",
+      "url": [
+        "https://www.taipeitimes.com/News/feat/archives/2026/08/16/2003862564",
+        "https://www.newslaundry.com/2016/02/03/netaji-files-what-happened-to-subhash-chandra-bose"
+      ]
+    },
+    {
+      "id": "f02",
+      "scene": "title",
+      "claim": "Bose, INA leader, boarded a Japanese bomber at Taipei intending to reach Manchuria (flight bound for Dairen).",
+      "url": [
+        "https://testbook.com/amp/important-days/subhas-chandra-bose-plane-crash-on-august-18-1945",
+        "https://thewire.in/history/netaji-subhas-chandra-bose-japan-plane-crash"
+      ]
+    },
+    {
+      "id": "f03",
+      "scene": "crash",
+      "claim": "The bomber crashed at Taihoku (Taipei), Japanese-held Taiwan, on the afternoon of 18 August 1945; take-off reported about 2-2.30 pm.",
+      "url": [
+        "https://en.wikipedia.org/wiki/Death_of_Subhas_Chandra_Bose",
+        "https://www.newslaundry.com/2016/02/03/netaji-files-what-happened-to-subhash-chandra-bose",
+        "https://aviation-safety.net/wikibase/174571"
+      ]
+    },
+    {
+      "id": "f04",
+      "scene": "crash",
+      "claim": "Bose died of third-degree burns in Taihoku Military Hospital, between 1900 and 2000 local time per the British Figgess report.",
+      "url": [
+        "https://en.wikipedia.org/wiki/Death_of_Subhas_Chandra_Bose",
+        "https://thewire.in/history/netaji-subhas-chandra-bose-disappearnce-part-one"
+      ]
+    },
+    {
+      "id": "f05",
+      "scene": "aftermath",
+      "claim": "Japanese radio broadcast his death on 23 August 1945; ashes reached Tokyo on 7 September and were handed to Renkoji's head priest.",
+      "url": [
+        "https://www.newslaundry.com/2016/02/03/netaji-files-what-happened-to-subhash-chandra-bose",
+        "https://www.everand.com/article/435657460/Cdata-Did-Indian-War-Hero-Subhas-Chandra-Bose-Die-In-Taiwan-Dna-Test-May-Give-Answers"
+      ]
+    },
+    {
+      "id": "f06",
+      "scene": "aftermath",
+      "claim": "Some Indians did not believe the crash happened and expected Bose to return.",
+      "url": [
+        "https://en.wikipedia.org/wiki/Death_of_Subhas_Chandra_Bose",
+        "https://thewire.in/history/netaji-subhas-chandra-bose-disappearnce-part-one"
+      ]
+    },
+    {
+      "id": "f07",
+      "scene": "inquiries",
+      "claim": "Shah Nawaz Committee (April 1956) and Khosla Commission (1970) concluded Bose died in an air crash; his elder brother Suresh Chandra Bose, a Shah Nawaz member, filed a dissent.",
+      "url": [
+        "https://eparlib.sansad.in/bitstream/123456789/449757/1/62819.pdf",
+        "https://amp.scroll.in/article/756493/scroll_in",
+        "https://www.newslaundry.com/2016/02/03/netaji-files-what-happened-to-subhash-chandra-bose"
+      ]
+    },
+    {
+      "id": "f08",
+      "scene": "inquiries",
+      "claim": "Mukherjee Commission (set up 1999, report 2005) concluded he did not die in the crash; Government of India did not agree with / rejected its findings.",
+      "url": [
+        "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2013-pdfs/ls-070513/6543.pdf",
+        "https://theprint.in/india/no-hurdle-from-renkoji-priests-to-transfer-netajis-remains-boses-kin-renew-return-plea/2458347",
+        "https://testbook.com/amp/important-days/subhas-chandra-bose-plane-crash-on-august-18-1945"
+      ]
+    },
+    {
+      "id": "f09",
+      "scene": "ashes",
+      "claim": "Bose's relatives have repeatedly called for DNA testing of the ashes at Renkoji temple, Tokyo.",
+      "url": [
+        "https://www.scmp.com/week-asia/politics/article/3037924/did-indian-war-hero-subhas-chandra-bose-die-taiwan-dna-test-may",
+        "https://theprint.in/india/netajis-daughter-says-shell-soon-approach-india-japan-for-dna-test-of-ashes-at-renkoji/1087836"
+      ]
+    },
+    {
+      "id": "f10",
+      "scene": "ashes",
+      "claim": "The Justice Vishnu Sahai Commission (UP) reported that it could not be ascertained that Gumnami Baba (Bhagwanji, d. 1985, Faizabad) was Bose, and portrayed him as a follower.",
+      "url": [
+        "https://www.lokmattimes.com/national/gumnami-baba-was-not-netaji-subhash-chandra-bose-report/amp/",
+        "https://www.deccanherald.com/india/many-similarities-but-gumnami-baba-not-netaji-panel-787628.html",
+        "https://www.dtnext.in/news/national/sahai-commission-starts-probe-into-gumnami-baba"
+      ]
+    },
+    {
+      "id": "f11",
+      "scene": "outro",
+      "claim": "India declassified and released 100 Netaji files on 23 January 2016; a minister said the government held only circumstantial evidence, not direct evidence, about his death.",
+      "url": [
+        "https://nationalarchives.nic.in/en/online-records-national-archives-india/netaji-papers",
+        "https://dawn.com/news/1234963"
+      ]
+    },
+    {
+      "id": "f12",
+      "scene": "outro",
+      "claim": "Most accounts and biographies place Bose's death in the Taipei crash; the Mukherjee finding and survivor-testimony disputes keep the question argued.",
+      "url": [
+        "https://amp.scroll.in/article/869642/scroll_in",
+        "https://thewire.in/history/netaji-subhas-chandra-bose-disappearnce-part-one"
+      ]
+    },
+    {
+      "id": "f13",
+      "scene": "outro",
+      "claim": "British inquiry (Figgess report, July 1946) concluded Bose died in the Taihoku crash.",
+      "url": [
+        "https://scroll.in/article/757039/scroll_in",
+        "https://thewire.in/history/netaji-subhas-chandra-bose-disappearnce-part-one"
+      ]
+    },
+    {
+      "id": "f14",
+      "scene": "inquiries",
+      "claim": "Mukherjee Commission relied on Taiwan's reply that no crash occurred on 18 Aug 1945, and judged the Renkoji ashes not Bose's.",
+      "url": [
+        "https://openthemagazine.com/columns/personal-history/subhas-chandra-boses-last-journey",
+        "https://theprint.in/india/no-hurdle-from-renkoji-priests-to-transfer-netajis-remains-boses-kin-renew-return-plea/2458347"
+      ]
+    }
   ],
   "conflicts": [
-    {"topic": "Number aboard / dead", "sources": "Wikipedia says 12 or 13 aboard; ASN lists at least 4 dead; Newslaundry cites Shah Nawaz: seven survived.", "chosen": "No number stated in narration."},
-    {"topic": "Crash time", "sources": "ASN c. 14:00; Newslaundry (Shah Nawaz) take-off 2-2.30 pm.", "chosen": "Said 'that afternoon' only."},
-    {"topic": "Mukherjee Commission outcome", "sources": "ThePrint/testbook: concluded he did not die in the crash; MHA reply calls its findings inconclusive; Scroll: uncertain what happened after he was in Taihoku.", "chosen": "Narration says the commission 'reports he did not' die in the crash, and the government rejects it. No claim about what happened instead."},
-    {"topic": "Taiwan crash records", "sources": "IANS/Dhar and Open: Taiwan said no crash recorded; Shah Nawaz, Khosla, Figgess, 2016 UK-site witness releases say it happened.", "chosen": "Omitted from narration; flag in on-screen footer if used."},
-    {"topic": "Sahai Commission on Gumnami Baba", "sources": "2017 Asian Age: majority of witnesses believed he was Bose; 2019 HT/Deccan Herald/Lokmat: not Bose, a follower; Gulf News: difficult to determine.", "chosen": "'found nothing to show it' (matches the report's 'cannot be ascertained' line)."},
-    {"topic": "DNA test status", "sources": "Family (Madhuri Bose) says India never ran one and the priest consented; JMCI report says temple unwilling.", "chosen": "Narration only says the family wants a test; no claim about who blocked it."}
+    {
+      "topic": "Number aboard / dead",
+      "sources": "Wikipedia says 12 or 13 aboard; ASN lists at least 4 dead; Newslaundry cites Shah Nawaz: seven survived.",
+      "chosen": "No number stated in narration."
+    },
+    {
+      "topic": "Crash time",
+      "sources": "ASN c. 14:00; Newslaundry (Shah Nawaz) take-off 2-2.30 pm.",
+      "chosen": "Said 'that afternoon' only."
+    },
+    {
+      "topic": "Mukherjee Commission outcome",
+      "sources": "ThePrint/testbook: concluded he did not die in the crash; MHA reply calls its findings inconclusive; Scroll: uncertain what happened after he was in Taihoku.",
+      "chosen": "Narration says the commission 'reports he did not' die in the crash, and the government rejects it. No claim about what happened instead."
+    },
+    {
+      "topic": "Taiwan crash records",
+      "sources": "IANS/Dhar and Open: Taiwan said no crash recorded; Shah Nawaz, Khosla, Figgess, 2016 UK-site witness releases say it happened.",
+      "chosen": "Now in narration, attributed: 'citing Taiwan's reply that no crash was recorded' (Mukherjee's basis)."
+    },
+    {
+      "topic": "Sahai Commission on Gumnami Baba",
+      "sources": "2017 Asian Age: majority of witnesses believed he was Bose; 2019 HT/Deccan Herald/Lokmat: not Bose, a follower; Gulf News: difficult to determine.",
+      "chosen": "'found nothing to show it' (matches the report's 'cannot be ascertained' line)."
+    },
+    {
+      "topic": "DNA test status",
+      "sources": "Family (Madhuri Bose) says India never ran one and the priest consented; JMCI report says temple unwilling.",
+      "chosen": "Narration only says the family wants a test; no claim about who blocked it."
+    },
+    {
+      "topic": "Tourane vs Saigon departure",
+      "sources": "The Wire: took off from Tourane; Shah Nawaz/Khosla accounts start the flight at Saigon.",
+      "chosen": "On-screen card says 'some accounts start at Saigon'; narration does not name the departure point."
+    },
+    {
+      "topic": "Minister's circumstantial-evidence remark",
+      "sources": "Dawn, Jan 2016 (Mahesh Sharma quoting PM to family).",
+      "chosen": "Narration dated 'That year' (2016), past tense."
+    }
   ],
   "corpus": [
-    {"url": "https://en.wikipedia.org/wiki/Death_of_Subhas_Chandra_Bose", "text": "Indian nationalist leader Subhas Chandra Bose died on 18 August 1945 from third-degree burns sustained after the bomber in which he was being transported as a guest of Lieutenant General Tsunamasa Shidei of the Imperial Japanese Kwantung Army crashed. Out of the 12 or 13 passengers on board, two passengers, Indian nationalist leader Subhas Chandra Bose and Lieutenant General Shidei died. Bose's death and the nature of the plane crash has been marked with numerous disputations and conspiracy theories. Some Indians did not believe that the crash had occurred, expecting Bose to return to secure India's independence."},
-    {"url": "https://thewire.in/history/netaji-subhas-chandra-bose-japan-plane-crash", "text": "By the second week of August 1945, World War Two had all but ended in Asia. The plane took off from Tourane at sunrise, August 18. It reached Taihoku (Taipei) at noon. It was filled with gasoline to capacity. The team was headed for Dairen (Dalian) in Manchuria to drop off Shidei. General Bhonsle, in Bangkok, was updated about the accident and subsequent death on the night of August 18. Netaji was cremated on August 20 at Taihoku."},
-    {"url": "https://www.taipeitimes.com/News/feat/archives/2026/08/16/2003862564", "text": "It was Aug. 18, 1945, three days after Japan announced its surrender to the Allies. Bose, who advocated armed struggle to free India from British rule, had worked closely with Imperial Japan."},
-    {"url": "https://www.newslaundry.com/2016/02/03/netaji-files-what-happened-to-subhash-chandra-bose", "text": "Netaji Subhash Chandra Bose is said to have died in a plane crash on August 18, 1945, in Formosa, Taiwan. On August 23, 1945, Japanese radio broadcast that Netaji had died. The committee came to the conclusion by majority view that Netaji had died in the plane crash. Japan had surrendered to the Allied Forces on August 15, 1945. The flight reached Formosa on August 18, 1945. It took off from the Taihoku Air Base at about 2-2.30 in the afternoon. General Shidei's service record was obtained from the Japanese Foreign office. Seven survived the crash. Five of them were interviewed by the committee in person. The Shah Nawaz Committee was set up on April 5, 1956 and consisted of Shah Nawaz Khan, Suresh Chandra Bose elder brother of Subhash Chandra Bose and SN Maitra. In all, one committee and two commissions were set up to enquire into Netaji's death: Shah Nawaz Committee in 1956, Khosla Commission in 1970 and Mukherjee Commission in 1999."},
-    {"url": "https://aviation-safety.net/wikibase/174571", "text": "Accident Mitsubishi Ki-21 Sally, Saturday 18 August 1945. Time c. 14:00. Owner operator Imperial Japanese Army. Location Taihoku Taipei Taiwan. At least four persons are said to have died in the crash, the chief pilot, copilot, Japanese General Tsunamasa Shidei and Subhas Chandra Bose who died in hospital from the burns sustained in the crash."},
-    {"url": "https://testbook.com/amp/important-days/subhas-chandra-bose-plane-crash-on-august-18-1945", "text": "The day was August 18, 1945, when the renowned Indian nationalist leader Subhas Chandra Bose boarded a Japanese bomber plane in Taipei, Taiwan, with the intention of escaping to Manchuria. Most inquiry commissions agreed that Bose died in the plane crash on August 18, 1945 in Taiwan. However, the Mukherjee Commission in 2005 stated that Bose's death could not be proved."},
-    {"url": "https://thewire.in/history/netaji-subhas-chandra-bose-disappearnce-part-one", "text": "Many more believe that he did not die on August 18, 1945, in a plane crash in Formosa as every major biography of Netaji says. One theory is that it was a ploy set up by Netaji himself, to hoodwink Allied forces and reach a safe place to continue the fight. The British India government sent two superintendents of police, Finney and Davis. He concluded: It is confirmed for certain that SC Bose died in a Taihoku Military Hospital sometime between 1900 hours and 2000 hours local time on the 18th August 1945. The Figgess report."},
-    {"url": "https://eparlib.sansad.in/bitstream/123456789/449757/1/62819.pdf", "text": "The Government had appointed Shah Nawaz Khan Committee in April, 1956 and Khosla Commission in July, 1970 to inquire into his reported death as a result of an aircraft accident and subsequent developments connected therewith. The Shah Nawaz Khan Committee and Khosla Commission had come to the conclusion that Netaji Subhash Chandra Bose met his death in an aircrash."},
-    {"url": "https://amp.scroll.in/article/756493/scroll_in", "text": "The Shah Nawaz report confirmed the official version: Bose died in Taipei. But Suresh Bose filed a dissenting report, alleging that Khan had been influenced by Nehru to stick to the official line. In 1970, Khan refuted these allegations before the Khosla Commission."},
-    {"url": "https://amp.scroll.in/article/869642/scroll_in", "text": "The first two came to the conclusion that Netaji died in a plane crash on 18 August 1945. The Mukherjee Report, after concluding that all the alternative theories about Netaji's death were false, concluded that Netaji was in Taihoku on 18 August 1945, but that it is uncertain what happened thereafter. However, as evidence became available from the mid-1950s, the only consistent story about Netaji's demise remains his death in a plane crash on 18 August 1945."},
-    {"url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2013-pdfs/ls-070513/6543.pdf", "text": "He did not die in the plane crash, as alleged. The Government of India examined the Justice Mukherjee Commission of Inquiry report in detail. The Government of India did not agree with the finding of Justice Mukherjee Commission of Inquiry that Netaji did not die in the plane crash. Since the findings of Justice Mukherjee Commission of Inquiry were inconclusive, the Government of India did not agree."},
-    {"url": "https://theprint.in/india/no-hurdle-from-renkoji-priests-to-transfer-netajis-remains-boses-kin-renew-return-plea/2458347", "text": "The commission concluded that Bose is dead, though he did not die in the plane crash, as alleged. The ashes in the Japanese temple are not of Netaji, the Commission had further concluded. The Indian government had rejected the findings of the Commission."},
-    {"url": "https://www.everand.com/article/435657460/Cdata-Did-Indian-War-Hero-Subhas-Chandra-Bose-Die-In-Taiwan-Dna-Test-May-Give-Answers", "text": "He was cremated two days later and his ashes were transported to Tokyo on September 7, where they were handed over to the head priest of Renkoji Temple."},
-    {"url": "https://www.scmp.com/week-asia/politics/article/3037924/did-indian-war-hero-subhas-chandra-bose-die-taiwan-dna-test-may", "text": "A relative of Indian nationalist Subhas Chandra Bose has renewed family calls for ashes stored at a temple in Tokyo to undergo DNA testing in an effort to put an end to claims that the freedom fighter survived a plane crash in Taiwan in August 1945, and a number of subsequent rumours about his fate. Surya Kumar Bose visited Renkoji Temple, in Tokyo's Suginami Ward, to examine the urn."},
-    {"url": "https://theprint.in/india/netajis-daughter-says-shell-soon-approach-india-japan-for-dna-test-of-ashes-at-renkoji/1087836", "text": "Netaji's daughter says she'll soon approach India, Japan for DNA test of ashes at Renkoji. Anita Bose Pfaff said she will soon approach the Indian and the Japanese governments for a DNA test of the ashes at Tokyo's Renkoji Temple."},
-    {"url": "https://www.lokmattimes.com/national/gumnami-baba-was-not-netaji-subhash-chandra-bose-report/amp/", "text": "For decades, people claimed that Gumnami Baba was actually Bose living in oblivion. The report says, From items recovered from the part of Ram Bhawan Faizabad, now Ayodhya, where Gumnami Baba a.k.a. Bhagwanji lived till his death, it cannot be ascertained that Gumnami Baba was Netaji Subhas Chandra Bose. The 130-page report has given 11-point findings that portray Gumnami Baba as Netaji's follower."},
-    {"url": "https://www.deccanherald.com/india/many-similarities-but-gumnami-baba-not-netaji-panel-787628.html", "text": "Despite many similarities, Gumnami Baba alias Bhagwanji was not Netaji Subhas Chandra Bose, concluded the retd Justice Vishnu Sahai Commission recently."},
-    {"url": "https://www.dtnext.in/news/national/sahai-commission-starts-probe-into-gumnami-baba", "text": "A judicial commission headed by Justice retd Vishnu started probe to ascertain his identity. Ram Bhawan, where Baba died on September 16, 1985."},
-    {"url": "https://nationalarchives.nic.in/en/online-records-national-archives-india/netaji-papers", "text": "The Government of India had decided to declassify the files relating to Netaji Subhas Chandra Bose and make them accessible to public. As a first step, digital copies of 100 files relating to Netaji were released in public domain, by Shri Narendra Modi, the Prime Minister of India on 23rd January 2016."},
-    {"url": "https://dawn.com/news/1234963", "text": "India's government on Saturday started declassifying secret files to settle questions over the death of Subhash Chandra Bose. India's Civil Aviation Minister Mahesh Sharma said Modi already has informed Bose's family that the government possessed only circumstantial evidence and not any direct evidence about his death."}
+    {
+      "url": "https://en.wikipedia.org/wiki/Death_of_Subhas_Chandra_Bose",
+      "text": "Indian nationalist leader Subhas Chandra Bose died on 18 August 1945 from third-degree burns sustained after the bomber in which he was being transported as a guest of Lieutenant General Tsunamasa Shidei of the Imperial Japanese Kwantung Army crashed. Out of the 12 or 13 passengers on board, two passengers, Indian nationalist leader Subhas Chandra Bose and Lieutenant General Shidei died. Bose's death and the nature of the plane crash has been marked with numerous disputations and conspiracy theories. Some Indians did not believe that the crash had occurred, expecting Bose to return to secure India's independence."
+    },
+    {
+      "url": "https://thewire.in/history/netaji-subhas-chandra-bose-japan-plane-crash",
+      "text": "By the second week of August 1945, World War Two had all but ended in Asia. The plane took off from Tourane at sunrise, August 18. It reached Taihoku (Taipei) at noon. It was filled with gasoline to capacity. The team was headed for Dairen (Dalian) in Manchuria to drop off Shidei. General Bhonsle, in Bangkok, was updated about the accident and subsequent death on the night of August 18. Netaji was cremated on August 20 at Taihoku."
+    },
+    {
+      "url": "https://www.taipeitimes.com/News/feat/archives/2026/08/16/2003862564",
+      "text": "It was Aug. 18, 1945, three days after Japan announced its surrender to the Allies. Bose, who advocated armed struggle to free India from British rule, had worked closely with Imperial Japan."
+    },
+    {
+      "url": "https://www.newslaundry.com/2016/02/03/netaji-files-what-happened-to-subhash-chandra-bose",
+      "text": "Netaji Subhash Chandra Bose is said to have died in a plane crash on August 18, 1945, in Formosa, Taiwan. On August 23, 1945, Japanese radio broadcast that Netaji had died. The committee came to the conclusion by majority view that Netaji had died in the plane crash. Japan had surrendered to the Allied Forces on August 15, 1945. The flight reached Formosa on August 18, 1945. It took off from the Taihoku Air Base at about 2-2.30 in the afternoon. General Shidei's service record was obtained from the Japanese Foreign office. Seven survived the crash. Five of them were interviewed by the committee in person. The Shah Nawaz Committee was set up on April 5, 1956 and consisted of Shah Nawaz Khan, Suresh Chandra Bose elder brother of Subhash Chandra Bose and SN Maitra. In all, one committee and two commissions were set up to enquire into Netaji's death: Shah Nawaz Committee in 1956, Khosla Commission in 1970 and Mukherjee Commission in 1999."
+    },
+    {
+      "url": "https://aviation-safety.net/wikibase/174571",
+      "text": "Accident Mitsubishi Ki-21 Sally, Saturday 18 August 1945. Time c. 14:00. Owner operator Imperial Japanese Army. Location Taihoku Taipei Taiwan. At least four persons are said to have died in the crash, the chief pilot, copilot, Japanese General Tsunamasa Shidei and Subhas Chandra Bose who died in hospital from the burns sustained in the crash."
+    },
+    {
+      "url": "https://testbook.com/amp/important-days/subhas-chandra-bose-plane-crash-on-august-18-1945",
+      "text": "The day was August 18, 1945, when the renowned Indian nationalist leader Subhas Chandra Bose boarded a Japanese bomber plane in Taipei, Taiwan, with the intention of escaping to Manchuria. Most inquiry commissions agreed that Bose died in the plane crash on August 18, 1945 in Taiwan. However, the Mukherjee Commission in 2005 stated that Bose's death could not be proved."
+    },
+    {
+      "url": "https://thewire.in/history/netaji-subhas-chandra-bose-disappearnce-part-one",
+      "text": "Many more believe that he did not die on August 18, 1945, in a plane crash in Formosa as every major biography of Netaji says. One theory is that it was a ploy set up by Netaji himself, to hoodwink Allied forces and reach a safe place to continue the fight. The British India government sent two superintendents of police, Finney and Davis. He concluded: It is confirmed for certain that SC Bose died in a Taihoku Military Hospital sometime between 1900 hours and 2000 hours local time on the 18th August 1945. The Figgess report."
+    },
+    {
+      "url": "https://eparlib.sansad.in/bitstream/123456789/449757/1/62819.pdf",
+      "text": "The Government had appointed Shah Nawaz Khan Committee in April, 1956 and Khosla Commission in July, 1970 to inquire into his reported death as a result of an aircraft accident and subsequent developments connected therewith. The Shah Nawaz Khan Committee and Khosla Commission had come to the conclusion that Netaji Subhash Chandra Bose met his death in an aircrash."
+    },
+    {
+      "url": "https://amp.scroll.in/article/756493/scroll_in",
+      "text": "The Shah Nawaz report confirmed the official version: Bose died in Taipei. But Suresh Bose filed a dissenting report, alleging that Khan had been influenced by Nehru to stick to the official line. In 1970, Khan refuted these allegations before the Khosla Commission."
+    },
+    {
+      "url": "https://amp.scroll.in/article/869642/scroll_in",
+      "text": "The first two came to the conclusion that Netaji died in a plane crash on 18 August 1945. The Mukherjee Report, after concluding that all the alternative theories about Netaji's death were false, concluded that Netaji was in Taihoku on 18 August 1945, but that it is uncertain what happened thereafter. However, as evidence became available from the mid-1950s, the only consistent story about Netaji's demise remains his death in a plane crash on 18 August 1945."
+    },
+    {
+      "url": "https://www.mha.gov.in/MHA1/Par2017/pdfs/par2013-pdfs/ls-070513/6543.pdf",
+      "text": "He did not die in the plane crash, as alleged. The Government of India examined the Justice Mukherjee Commission of Inquiry report in detail. The Government of India did not agree with the finding of Justice Mukherjee Commission of Inquiry that Netaji did not die in the plane crash. Since the findings of Justice Mukherjee Commission of Inquiry were inconclusive, the Government of India did not agree."
+    },
+    {
+      "url": "https://theprint.in/india/no-hurdle-from-renkoji-priests-to-transfer-netajis-remains-boses-kin-renew-return-plea/2458347",
+      "text": "The commission concluded that Bose is dead, though he did not die in the plane crash, as alleged. The ashes in the Japanese temple are not of Netaji, the Commission had further concluded. The Indian government had rejected the findings of the Commission."
+    },
+    {
+      "url": "https://www.everand.com/article/435657460/Cdata-Did-Indian-War-Hero-Subhas-Chandra-Bose-Die-In-Taiwan-Dna-Test-May-Give-Answers",
+      "text": "He was cremated two days later and his ashes were transported to Tokyo on September 7, where they were handed over to the head priest of Renkoji Temple."
+    },
+    {
+      "url": "https://www.scmp.com/week-asia/politics/article/3037924/did-indian-war-hero-subhas-chandra-bose-die-taiwan-dna-test-may",
+      "text": "A relative of Indian nationalist Subhas Chandra Bose has renewed family calls for ashes stored at a temple in Tokyo to undergo DNA testing in an effort to put an end to claims that the freedom fighter survived a plane crash in Taiwan in August 1945, and a number of subsequent rumours about his fate. Surya Kumar Bose visited Renkoji Temple, in Tokyo's Suginami Ward, to examine the urn."
+    },
+    {
+      "url": "https://theprint.in/india/netajis-daughter-says-shell-soon-approach-india-japan-for-dna-test-of-ashes-at-renkoji/1087836",
+      "text": "Netaji's daughter says she'll soon approach India, Japan for DNA test of ashes at Renkoji. Anita Bose Pfaff said she will soon approach the Indian and the Japanese governments for a DNA test of the ashes at Tokyo's Renkoji Temple."
+    },
+    {
+      "url": "https://www.lokmattimes.com/national/gumnami-baba-was-not-netaji-subhash-chandra-bose-report/amp/",
+      "text": "For decades, people claimed that Gumnami Baba was actually Bose living in oblivion. The report says, From items recovered from the part of Ram Bhawan Faizabad, now Ayodhya, where Gumnami Baba a.k.a. Bhagwanji lived till his death, it cannot be ascertained that Gumnami Baba was Netaji Subhas Chandra Bose. The 130-page report has given 11-point findings that portray Gumnami Baba as Netaji's follower."
+    },
+    {
+      "url": "https://www.deccanherald.com/india/many-similarities-but-gumnami-baba-not-netaji-panel-787628.html",
+      "text": "Despite many similarities, Gumnami Baba alias Bhagwanji was not Netaji Subhas Chandra Bose, concluded the retd Justice Vishnu Sahai Commission recently."
+    },
+    {
+      "url": "https://www.dtnext.in/news/national/sahai-commission-starts-probe-into-gumnami-baba",
+      "text": "A judicial commission headed by Justice retd Vishnu started probe to ascertain his identity. Ram Bhawan, where Baba died on September 16, 1985."
+    },
+    {
+      "url": "https://nationalarchives.nic.in/en/online-records-national-archives-india/netaji-papers",
+      "text": "The Government of India had decided to declassify the files relating to Netaji Subhas Chandra Bose and make them accessible to public. As a first step, digital copies of 100 files relating to Netaji were released in public domain, by Shri Narendra Modi, the Prime Minister of India on 23rd January 2016."
+    },
+    {
+      "url": "https://dawn.com/news/1234963",
+      "text": "India's government on Saturday started declassifying secret files to settle questions over the death of Subhash Chandra Bose. India's Civil Aviation Minister Mahesh Sharma said Modi already has informed Bose's family that the government possessed only circumstantial evidence and not any direct evidence about his death."
+    },
+    {
+      "url": "https://openthemagazine.com/columns/personal-history/subhas-chandra-boses-last-journey",
+      "text": "On the basis of that response, this commission reported that no plane crash had happened at the Taihoku (Taipei) airfield on 18 August 1945."
+    },
+    {
+      "url": "https://scroll.in/article/757039/scroll_in",
+      "text": "On July 25, 1946, Figgess reported that their mortal enemy had indeed met his corporeal death on August 18, 1945. Finney's report reached the definite conclusion that Bose had indeed died as a result of the plane crash on August 18, 1945."
+    }
   ]
 }

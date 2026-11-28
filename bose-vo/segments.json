@@ -102,8 +102,8 @@
     {
       "id": "seg06",
       "scene": "aftermath",
-      "text": "Back in India, many simply refuse to believe it.",
-      "tts": "Back in India, many simply refuse to believe it.",
+      "text": "Across India, doubt spreads.",
+      "tts": "Across India, doubt spreads.",
       "pause_after": 0.8,
       "facts": [
         "f06"
@@ -124,8 +124,8 @@
     {
       "id": "seg08",
       "scene": "inquiries",
-      "text": "In two thousand five, the Mukherjee Commission reports he did not. The government rejects it.",
-      "tts": "In two thousand five, the Mukherjee Commission reports he did not. The government rejects it.",
+      "text": "In two thousand five, the Mukherjee Commission reports he did not, citing Taiwan's reply that no crash was recorded. The government rejects it.",
+      "tts": "In two thousand five, the Mukherjee Commission reports he did not, citing Taiwan's reply that no crash was recorded. The government rejects it.",
       "pause_after": 0.8,
       "facts": [
         "f08"
@@ -135,8 +135,8 @@
     {
       "id": "seg09",
       "scene": "ashes",
-      "text": "Relatives keep asking for a DNA test on the remains held at Renkoji, a Tokyo temple.",
-      "tts": "Relatives keep asking for a DNA test on the remains held at Renko-ji, a Tokyo temple.",
+      "text": "It also judges the ashes at Renkoji, a Tokyo temple, not his. Relatives still ask for a DNA test.",
+      "tts": "It also judges the ashes at Renko-ji, a Tokyo temple, not his. Relatives still ask for a DNA test.",
       "pause_after": 0.4,
       "facts": [
         "f09"
@@ -157,8 +157,8 @@
     {
       "id": "seg11",
       "scene": "outro",
-      "text": "In twenty sixteen, India began releasing its Netaji files. A minister said the government holds only circumstantial evidence.",
-      "tts": "In twenty sixteen, India began releasing its Netaji files. A minister said the government holds only circumstantial evidence.",
+      "text": "In twenty sixteen, India began releasing its Netaji files. That year, a minister said the government held only circumstantial evidence.",
+      "tts": "In twenty sixteen, India began releasing its Netaji files. That year, a minister said the government held only circumstantial evidence.",
       "pause_after": 0.4,
       "facts": [
         "f11"
@@ -168,8 +168,8 @@
     {
       "id": "seg12",
       "scene": "outro",
-      "text": "Most accounts place his death in Taipei. Yet the dispute never ended.",
-      "tts": "Most accounts place his death in Taipei. Yet the dispute never ended.",
+      "text": "Most accounts, including a British inquiry of nineteen forty-six, place his death in Taipei. Yet the dispute never ended.",
+      "tts": "Most accounts, including a British inquiry of nineteen forty-six, place his death in Taipei. Yet the dispute never ended.",
       "pause_after": 1.0,
       "facts": [
         "f12"
