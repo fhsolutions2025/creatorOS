@@ -1,5 +1,5 @@
 {
-  "total": 75.047,
+  "total": 75.046,
   "segments": [
     {
       "id": "seg01",
@@ -251,7 +251,7 @@
         },
         {
           "text": "to",
-          "start": 18.249,
+          "start": 18.25,
           "end": 18.378
         },
         {
@@ -266,7 +266,7 @@
         },
         {
           "text": "hospital",
-          "start": 18.932,
+          "start": 18.933,
           "end": 19.603
         },
         {
@@ -276,7 +276,7 @@
         },
         {
           "text": "night",
-          "start": 20.699,
+          "start": 20.7,
           "end": 21.138
         },
         {
@@ -382,7 +382,7 @@
       "start": 30.208,
       "end": 33.061,
       "pause_after": 0.8,
-      "gain_db": -1.0,
+      "gain_db": -0.9,
       "words": [
         {
           "text": "Back",
@@ -472,7 +472,7 @@
         {
           "text": "seventy",
           "start": 36.373,
-          "end": 36.772
+          "end": 36.773
         },
         {
           "text": "conclude",
@@ -521,7 +521,7 @@
         },
         {
           "text": "dissents",
-          "start": 40.356,
+          "start": 40.357,
           "end": 41.014
         }
       ]
@@ -705,7 +705,7 @@
       "id": "seg10",
       "scene": "ashes",
       "start": 54.055,
-      "end": 59.832,
+      "end": 59.831,
       "pause_after": 0.7,
       "gain_db": -0.5,
       "words": [
@@ -727,7 +727,7 @@
         {
           "text": "Faizabad",
           "start": 54.669,
-          "end": 55.339
+          "end": 55.34
         },
         {
           "text": "was",
@@ -799,170 +799,170 @@
     {
       "id": "seg11",
       "scene": "outro",
-      "start": 60.532,
-      "end": 68.782,
+      "start": 60.531,
+      "end": 68.781,
       "pause_after": 0.4,
       "gain_db": -0.2,
       "words": [
         {
           "text": "In",
-          "start": 60.447,
-          "end": 60.641
+          "start": 60.446,
+          "end": 60.64
         },
         {
           "text": "twenty",
-          "start": 60.654,
-          "end": 60.963
+          "start": 60.653,
+          "end": 60.962
         },
         {
           "text": "sixteen",
-          "start": 60.976,
-          "end": 61.556
+          "start": 60.975,
+          "end": 61.555
         },
         {
           "text": "India",
-          "start": 61.775,
-          "end": 62.174
+          "start": 61.774,
+          "end": 62.173
         },
         {
           "text": "began",
-          "start": 62.187,
-          "end": 62.535
+          "start": 62.186,
+          "end": 62.534
         },
         {
           "text": "releasing",
-          "start": 62.548,
-          "end": 63.076
+          "start": 62.547,
+          "end": 63.075
         },
         {
           "text": "its",
-          "start": 63.089,
-          "end": 63.218
+          "start": 63.088,
+          "end": 63.217
         },
         {
           "text": "Netaji",
-          "start": 63.231,
-          "end": 63.746
+          "start": 63.23,
+          "end": 63.745
         },
         {
           "text": "files",
-          "start": 63.759,
-          "end": 64.442
+          "start": 63.758,
+          "end": 64.441
         },
         {
           "text": "A",
-          "start": 65.333,
-          "end": 65.475
+          "start": 65.332,
+          "end": 65.474
         },
         {
           "text": "minister",
-          "start": 65.488,
-          "end": 65.9
+          "start": 65.487,
+          "end": 65.899
         },
         {
           "text": "said",
-          "start": 65.913,
-          "end": 66.119
+          "start": 65.912,
+          "end": 66.118
         },
         {
           "text": "the",
-          "start": 66.132,
-          "end": 66.222
+          "start": 66.131,
+          "end": 66.221
         },
         {
           "text": "government",
-          "start": 66.235,
-          "end": 66.66
+          "start": 66.234,
+          "end": 66.659
         },
         {
           "text": "holds",
-          "start": 66.673,
-          "end": 66.931
+          "start": 66.672,
+          "end": 66.93
         },
         {
           "text": "only",
-          "start": 66.944,
-          "end": 67.214
+          "start": 66.943,
+          "end": 67.213
         },
         {
           "text": "circumstantial",
-          "start": 67.227,
-          "end": 68.104
+          "start": 67.226,
+          "end": 68.103
         },
         {
           "text": "evidence",
           "start": 68.116,
-          "end": 68.658
+          "end": 68.657
         }
       ]
     },
     {
       "id": "seg12",
       "scene": "outro",
-      "start": 69.182,
-      "end": 74.047,
+      "start": 69.181,
+      "end": 74.046,
       "pause_after": 1.0,
-      "gain_db": -1.1,
+      "gain_db": -1.0,
       "words": [
         {
           "text": "Most",
-          "start": 69.101,
-          "end": 69.462
+          "start": 69.1,
+          "end": 69.461
         },
         {
           "text": "accounts",
-          "start": 69.474,
-          "end": 69.835
+          "start": 69.473,
+          "end": 69.834
         },
         {
           "text": "place",
-          "start": 69.848,
-          "end": 70.132
+          "start": 69.847,
+          "end": 70.131
         },
         {
           "text": "his",
-          "start": 70.145,
-          "end": 70.299
+          "start": 70.144,
+          "end": 70.298
         },
         {
           "text": "death",
-          "start": 70.312,
-          "end": 70.621
+          "start": 70.311,
+          "end": 70.62
         },
         {
           "text": "in",
-          "start": 70.634,
-          "end": 70.763
+          "start": 70.633,
+          "end": 70.762
         },
         {
           "text": "Taipei",
-          "start": 70.776,
-          "end": 71.485
+          "start": 70.775,
+          "end": 71.484
         },
         {
           "text": "Yet",
           "start": 72.375,
-          "end": 72.595
+          "end": 72.594
         },
         {
           "text": "the",
-          "start": 72.607,
-          "end": 72.685
+          "start": 72.606,
+          "end": 72.684
         },
         {
           "text": "dispute",
-          "start": 72.698,
-          "end": 73.149
+          "start": 72.697,
+          "end": 73.148
         },
         {
           "text": "never",
-          "start": 73.162,
-          "end": 73.471
+          "start": 73.161,
+          "end": 73.47
         },
         {
           "text": "ended",
-          "start": 73.484,
-          "end": 73.922
+          "start": 73.483,
+          "end": 73.921
         }
       ]
     }
