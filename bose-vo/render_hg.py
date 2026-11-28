@@ -3,9 +3,10 @@
 Render model (grammar borrowed from the Shadow Puppetry style idea): image = tonemap(lamp x hide transmission x cloth).
 Usage: render_hg.py [scene ...] | --preview T | --still scene T out.png"""
 import json, math, os, subprocess, sys
+MIXED = os.environ.get("MIXED") == "1"; OUT = os.environ.get("OUT", "build_hg")
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
-from scipy.ndimage import gaussian_filter
+from scipy.ndimage import gaussian_filter, binary_erosion
 
 W, H, FPS, TAIL = 1280, 720, 30, 2.0
 SX0, SY0, SX1, SY1 = 40, 22, 1240, 612            # the cloth screen
@@ -336,7 +337,7 @@ def scene_title(d, t, tg, S, dur):
     return 0.12 + 0.88 * smooth(t / 2.2)
 
 def scene_crash(d, t, tg, S, dur):
-    Z4 = TOK["seg04"][0][0] - S - 0.45; actB = curtain(d, t, Z4) if False else (t >= Z4 + 0.38)
+    Z4 = TOK["seg04"][0][0] - S - 0.45; actB = (t >= Z4) if MIXED else (t >= Z4 + 0.38)
     tc = TOK["seg03"][7][0] - S; flash = 1.0; lamp = 1.0
     if not actB:
         backdrop(d, t, (330, 240, 90), off=t * 6)
@@ -370,7 +371,7 @@ def scene_crash(d, t, tg, S, dur):
         figure(d, 800, GROUND, 1.0, -1, coat=(230, 214, 176), trou=(150, 120, 80), cap=False, bow=0.38 * bw, arms=(0.2, 0.7, -0.1, 0.2), t=t, seed=3)
         figure(d, 930, GROUND, 0.95, -1, coat=TEAL, cap=False, hair=True, arms=(0.1, 0.5, 0.0, 0.3), t=t, seed=5)
         lamp *= 1 - 0.55 * smooth((t - (TOK["seg04"][11][0] - S)) / 5.5)
-    curtain(d, t, Z4)
+    if not MIXED: curtain(d, t, Z4)
     return lamp
 
 def scene_aftermath(d, t, tg, S, dur):
@@ -519,6 +520,8 @@ def light(hide, lamp, tg, t_flash=0.0):
 
 def frame(name, f):
     i = ORDER.index(name); S = STARTS[i]; t = (f - SF[i]) / FPS; tg = f / FPS; dur = (SF[i + 1] - SF[i]) / FPS
+    if MIXED and name in DIRECT and (name != "crash" or t < TOK["seg04"][0][0] - S - 0.45):
+        return frame_direct(name, f, t, tg, S, dur)
     hide = Image.new("RGB", (W, H), (255, 255, 255)); d = ImageDraw.Draw(hide)
     lamp = SCENES[name](d, t, tg, S, dur)
     hide = hide.filter(ImageFilter.GaussianBlur(0.9))
@@ -527,6 +530,8 @@ def frame(name, f):
         ts = t - (TOK["seg03"][7][0] - S)
         if 0 <= ts < 0.55:
             dx = int(round(9 * math.exp(-ts * 7) * math.sin(ts * 66))); dy = int(round(6 * math.exp(-ts * 7) * math.cos(ts * 59))); base = np.roll(base, (dy, dx), (0, 1))
+    if MIXED and name == "crash":
+        base = (base * clamp((t - (TOK["seg04"][0][0] - S - 0.45)) / 0.4)).astype(np.uint8)
     img = Image.alpha_composite(Image.fromarray(base).convert("RGBA"), FRAME)
     ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); od = ImageDraw.Draw(ov); m = META[name]; fa = (5.4, 6.2) if name != "title" else (dur - 1.4, dur - 0.5)
     if name == "title":
@@ -543,13 +548,137 @@ def frame(name, f):
     return Image.alpha_composite(img, ov).convert("RGB")
 
 def render_scene(name):
-    i = ORDER.index(name); os.makedirs("build_hg", exist_ok=True)
-    cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-pix_fmt", "yuv420p", f"build_hg/{name}.tmp.mp4"]
+    i = ORDER.index(name); os.makedirs(OUT, exist_ok=True)
+    cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-c:v", "libx264", "-crf", "18", "-preset", "veryfast", "-pix_fmt", "yuv420p", f"{OUT}/{name}.tmp.mp4"]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for f in range(SF[i], SF[i + 1]): p.stdin.write(frame(name, f).tobytes())
     p.stdin.close(); rc = p.wait()
-    if rc == 0: os.replace(f"build_hg/{name}.tmp.mp4", f"build_hg/{name}.mp4")
+    if rc == 0: os.replace(f"{OUT}/{name}.tmp.mp4", f"{OUT}/{name}.mp4")
     print(name, "done" if rc == 0 else f"rc={rc}", SF[i + 1] - SF[i], "frames", flush=True)
+
+
+# ======================= direct styles (mixed cut) =======================
+MONO, MONOB = fnt("FreeMono.ttf", 17), fnt("FreeMonoBold.ttf", 19)
+COLD, WARMC = np.array([120, 205, 235], np.float32), np.array([255, 172, 64], np.float32)
+def _radar_static():
+    im = Image.new("RGB", (W, H), (0, 0, 0)); d = ImageDraw.Draw(im)
+    for k in range(0, W, 80): d.line((k, 0, k, 612), fill=(10, 28, 36))
+    for k in range(0, 612, 80): d.line((0, k, W, k), fill=(10, 28, 36))
+    for rr in range(120, 1200, 160): d.ellipse((640 - rr, 640 - rr, 640 + rr, 640 + rr), outline=(18, 52, 66))
+    for k in range(7):
+        pts = [(x, 520 + k * 15 + 24 * math.sin(x / 110 + k * 0.8) + 11 * math.sin(x / 37 + k)) for x in range(0, W + 20, 20)]; d.line(pts, fill=(70, 140, 160), width=1)
+    return np.asarray(im, np.float32)
+RSTAT = None
+def crash_path(t, tc):
+    tf = tc - 1.1
+    if t < tf: return 120 + 574 * 0.82 * (t / tf) * (700 / 574) * 0 + (700 - 120) * (t / tf) * 0.82, 215 + 8 * math.sin(t * 1.4), 0.0
+    if t < tc: u = (t - tf) / (tc - tf); return 120 + 574 * 0.82 + 126 * u, 215 + (GROUND - 90 - 215) * u * u, 0.9 * u
+    return 802, GROUND - 56, 0.42
+def plane_edge(x, y, ang, t, prop):
+    tmp = Image.new("RGB", (W, H), (255, 255, 255)); plane(ImageDraw.Draw(tmp), x, y, 1.0, ang, t, prop=prop, jt=0.0)
+    m = np.asarray(tmp.convert("L")) < 150; return m & ~binary_erosion(m, iterations=2)
+def radar_crash(t, tg, S, dur):
+    global RSTAT
+    if RSTAT is None: RSTAT = _radar_static()
+    P_ = 1.8; xs = np.arange(W, dtype=np.float32); tc = TOK["seg03"][7][0] - S
+    ts = (t - xs / W * P_) % P_; I = 0.10 + 0.9 * np.exp(-ts / 0.9)
+    cv = RSTAT * I[None, :, None]
+    xf = (t % P_) / P_ * W; cv += np.exp(-((xs - xf) / 5.0) ** 2)[None, :, None] * COLD * 0.7
+    cv[612:] = 0
+    for k in range(5, 0, -1):                                   # cold echoes of earlier positions
+        te = t - 0.3 * k
+        if te > 0 and te < tc: x, y, a = crash_path(te, tc); cv += plane_edge(x, y, a, te, 1.0)[..., None] * COLD * (0.5 * (1 - k / 6))
+    x, y, a = crash_path(t, tc); e = plane_edge(x, y, a, t, 1.0 if t < tc else 0.0)
+    if t < tc:
+        tsp = (t - x / W * P_) % P_; inten = 0.35 + 0.65 * math.exp(-tsp / 0.7)
+        if t > tc - 1.1: inten = max(inten, 0.8 + 0.2 * math.sin(t * 25))
+    else: inten = 0.8 + 0.2 * math.sin(t * 17)
+    cv += e[..., None] * WARMC * inten
+    if t >= tc:
+        u = t - tc; yy_, xx_ = np.mgrid[0:612, 0:W].astype(np.float32); rr = np.sqrt((xx_ - 802) ** 2 + (yy_ - (GROUND - 30)) ** 2)
+        for dl in (0.0, 0.35): uu = max(0, u - dl); cv[:612] += (np.exp(-((rr - uu * 380) / 4.0) ** 2) * math.exp(-uu * 1.5))[..., None] * WARMC * 0.9
+        cv[:612] += np.exp(-(rr / 60.0) ** 2)[..., None] * WARMC * 0.5 * math.exp(-u * 3)
+    im = Image.fromarray(np.clip(cv, 0, 255).astype(np.uint8)); d = ImageDraw.Draw(im)
+    d.text((1216, 44), "TAIHOKU · 18 AUG 1945", font=MONO, fill=(120, 205, 235), anchor="ra")
+    st = "TRACK: IN FLIGHT" if t < tc - 1.1 else ("TRACK: DEGRADED" if t < tc else ("CONTACT LOST" if int(t * 3) % 2 == 0 or t - tc > 1.2 else ""))
+    if st: d.text((1216, 70), st, font=MONOB, fill=(255, 172, 64) if t >= tc - 1.1 else (120, 205, 235), anchor="ra")
+    return im
+
+def _halftone(d, mask, ox, oy, cell, col, ang=0.785):
+    h, w = mask.shape; m = gaussian_filter(mask, 1.5); ca, sa = math.cos(ang), math.sin(ang)
+    for gy in range(-w, h + w, cell):
+        for gx in range(-w, h + w, cell):
+            x, y = gx * ca - gy * sa + w / 2, gx * sa + gy * ca + h / 2
+            if 0 <= x < w and 0 <= y < h:
+                v = m[int(y), int(x)] * (0.6 + 0.5 * (y / h))
+                if v > 0.1: r = cell * 0.62 * min(1, v) ** 0.7; d.ellipse((ox + x - r, oy + y - r, ox + x + r, oy + y + r), fill=col)
+PAPER = None
+def _paper():
+    r_ = np.random.default_rng(5); f1 = gaussian_filter(r_.random((H, W)).astype(np.float32), 40); f1 = (f1 - f1.min()) / (f1.max() - f1.min())
+    f2 = r_.normal(0, 3, (H, W)).astype(np.float32); vig = 1 - 0.22 * (((xx - 640) / 640) ** 2 + ((yy - 360) / 360) ** 2) / 2
+    base = np.array([238, 226, 196], np.float32) * (0.93 + 0.07 * f1)[..., None] * vig[..., None] + f2[..., None]
+    base[:, 638:642] *= 0.93; return np.clip(base, 0, 255).astype(np.uint8)
+_ST = {}
+def stamp_sprite(text, col, a=-0.18):
+    k = (text, col)
+    if k not in _ST:
+        im = Image.new("RGBA", (360, 120), (0, 0, 0, 0)); d = ImageDraw.Draw(im); d.rounded_rectangle((6, 6, 353, 113), 10, outline=col + (235,), width=7)
+        d.text((180, 60), text, font=fnt("FreeSansBold.ttf", 52), fill=col + (235,), anchor="mm"); _ST[k] = im.rotate(math.degrees(-a), expand=True, resample=Image.BICUBIC)
+    return _ST[k]
+def put_stamp(img, text, col, cx, cy, p, sc=1.0):
+    if p <= 0: return
+    sp = stamp_sprite(text, col); s_ = sc * (1 + 0.55 * (1 - ease3(p))); sp = sp.resize((int(sp.width * s_), int(sp.height * s_)))
+    if p < 1: sp.putalpha(sp.getchannel("A").point(lambda v: int(v * ease3(p * 1.5))))
+    img.alpha_composite(sp, (int(cx - sp.width / 2), int(cy - sp.height / 2)))
+def note(img, text, cx, cy, p, ang=0.06, fnt_=None):
+    if p <= 0: return
+    f_ = fnt_ or F_SM; w_ = int(f_.getlength(text)) + 30; lay = Image.new("RGBA", (w_, 44), (250, 228, 120, 255)); d = ImageDraw.Draw(lay); d.text((w_ / 2, 22), text, font=f_, fill=(40, 30, 20, 255), anchor="mm")
+    lay = lay.rotate(math.degrees(ang), expand=True, resample=Image.BICUBIC); lay.putalpha(lay.getchannel("A").point(lambda v: int(v * ease3(p))))
+    img.alpha_composite(lay, (int(cx - lay.width / 2), int(cy - lay.height / 2 - 30 * (1 - ease3(p)))))
+def dossier(t, tg, S, dur):
+    global PAPER
+    if PAPER is None: PAPER = _paper()
+    A = lambda sid, i: TOK[sid][i][0] - S
+    im = Image.fromarray(PAPER).convert("RGBA"); d = ImageDraw.Draw(im)
+    BL, RD, BK = (28, 42, 110), (200, 50, 40), (36, 28, 22)
+    a_ = clamp(t / 0.5)
+    if a_ > 0:
+        hd = m_h = META["inquiries"]["heading"]; d.text((64 + 5, 36 + 4), hd, font=F_HT, fill=RD + (int(220 * a_),)); d.text((64, 36), hd, font=F_HT, fill=BK + (int(255 * a_),))
+        d.rounded_rectangle((W - 330, 40, W - 40, 82), 4, outline=BK, width=2); d.text((W - 185, 61), "CASE FILE · NETAJI", font=MONOB, fill=BK, anchor="mm")
+        d.text((66, 128), META["inquiries"]["sub"], font=MONOB, fill=(90, 70, 50))
+    cards = [(215, "A", "1956", ("seg07", 0), BL), (640, "B", "1970", ("seg07", 3), BL), (1065, "C", "2005", ("seg08", 0), RD)]
+    for cx, ex, yr, (sid, wi), col in cards:
+        p = ease3((t - A(sid, wi)) / 0.5)
+        if p <= 0: continue
+        oy = -90 * (1 - p); x0, y0 = cx - 175, 190 + oy
+        d.rectangle((x0 + 7, y0 + 8, x0 + 357, y0 + 358), fill=(190, 172, 140)); d.rectangle((x0, y0, x0 + 350, y0 + 350), fill=(250, 245, 228), outline=BK, width=2)
+        d.rectangle((cx - 40, y0 - 12, cx + 40, y0 + 12), fill=(224, 208, 150))
+        d.text((x0 + 18, y0 + 18), f"EXHIBIT {ex}", font=MONOB, fill=(90, 70, 50)); d.text((x0 + 4 + 340, y0 + 200 + 4), yr, font=F_HT, fill=RD + (170,), anchor="rm") if False else None
+        d.text((x0 + 332 + 4, y0 + 56 + 3), yr, font=F_HT, fill=RD, anchor="ra"); d.text((x0 + 332, y0 + 56), yr, font=F_HT, fill=BK, anchor="ra")
+        tmp = Image.new("RGB", (220, 300), (255, 255, 255)); figure(ImageDraw.Draw(tmp), 110, 292, 1.2, 1, coat=INK, rod=False, t=t, seed=ord(ex), cap=(ex == "B"), turban=(ex == "C"), hair=(ex == "A"), arms=(0.3, 1.2, -0.1, 0.4))
+        mask = 1 - np.asarray(tmp.convert("L"), np.float32) / 255; _halftone(d, mask, x0 + 6, y0 + 54, 6, col)
+    ps = ease3((t - A("seg07", 10)) / 0.25)
+    put_stamp(im, "CRASH", BL, 270, 505, (t - A("seg07", 10)) / 0.25, 0.7); put_stamp(im, "CRASH", BL, 695, 505, (t - A("seg07", 10)) / 0.25, 0.7)
+    put_stamp(im, "NO CRASH", RD, 1120, 505, (t - A("seg08", 12)) / 0.25, 0.7)
+    note(im, "भाई: असहमत", 640, 175, (t - A("seg07", 15)) / 0.4, 0.07, F_PLS)
+    note(im, "Taiwan: no record", 1160, 215, (t - A("seg08", 14)) / 0.4, -0.08, F_PLS)
+    pr = (t - A("seg08", 25)) / 0.2
+    if pr > 0:
+        sh = int(8 * math.exp(-(t - A("seg08", 25)) * 9) * math.sin(t * 80)) if pr < 3 else 0
+        put_stamp(im, "REJECTED", BK, 1000 + sh, 400, pr, 1.25)
+    ov = ImageDraw.Draw(im); ov.rectangle((0, 620, W, H), fill=(26, 20, 16, 255)); ov.line((0, 620, W, 620), fill=(200, 140, 56, 255), width=3)
+    return im.convert("RGB")
+
+DIRECT = dict(crash=radar_crash, inquiries=dossier)
+def frame_direct(name, f, t, tg, S, dur):
+    i = ORDER.index(name); img = DIRECT[name](t, tg, S, dur).convert("RGBA")
+    if name == "crash":
+        ImageDraw.Draw(img).rectangle((0, 620, W, H), fill=(6, 8, 10, 255)); ImageDraw.Draw(img).line((0, 620, W, 620), fill=(60, 120, 140, 255), width=2)
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); od = ImageDraw.Draw(ov); m = META[name]
+    if name == "crash":
+        fa = (5.4, 6.2); words_reveal(od, m["heading"], F_H, 64, 40, t, 0.2, WHITE, fa, 0.12, 18); words_reveal(od, m["sub"], F_SUB, 64, 100, t, 0.7, GOLD, fa, 0.1, 14)
+    draw_caption(od, tg)
+    return Image.alpha_composite(img, ov).convert("RGB")
 
 if __name__ == "__main__":
     a = sys.argv[1:]; os.makedirs("build_hg", exist_ok=True)
