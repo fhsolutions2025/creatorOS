@@ -1,0 +1,180 @@
+{
+  "title": "नेताजी का लापता होना (Hinglish)",
+  "voice": {
+    "id": "hi-IN-MadhurNeural",
+    "pitch": "+0Hz",
+    "rate": "+5%"
+  },
+  "scenes": [
+    {
+      "id": "title",
+      "era": "title",
+      "heading": "नेताजी का लापता होना",
+      "sub": "Subhas Chandra Bose · अगस्त 1945"
+    },
+    {
+      "id": "crash",
+      "era": "disaster",
+      "heading": "18 अगस्त 1945",
+      "sub": "Taihoku, Taiwan"
+    },
+    {
+      "id": "aftermath",
+      "era": "industrial",
+      "heading": "Death का ऐलान, शक की शुरुआत",
+      "sub": "Tokyo और India, 1945"
+    },
+    {
+      "id": "inquiries",
+      "era": "medieval",
+      "heading": "तीन inquiries",
+      "sub": "1956, 1970, 2005"
+    },
+    {
+      "id": "ashes",
+      "era": "ancient",
+      "heading": "अस्थियाँ और एक साधु",
+      "sub": "Renkoji और Faizabad"
+    },
+    {
+      "id": "outro",
+      "era": "outro",
+      "heading": "जो files तय नहीं कर पाईं",
+      "sub": "Evidence बनाम विश्वास"
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg01",
+      "scene": "title",
+      "text": "Japan ने surrender कर दिया है। पर एक आदमी अब भी निकलने की कोशिश में है।",
+      "tts": "Japan ने surrender कर दिया है। पर एक आदमी अब भी निकलने की कोशिश में है।",
+      "pause_after": 0.6,
+      "facts": [
+        "f01"
+      ],
+      "action": "Dark title card; heading letters rise in; low drone."
+    },
+    {
+      "id": "seg02",
+      "scene": "title",
+      "text": "Indian National Army के नेता सुभाष चंद्र बोस एक Japanese bomber में Manchuria के लिए सवार होते हैं।",
+      "tts": "Indian National Army के नेता सुभाष चंद्र बोस एक Japanese bomber में Manchuria के लिए सवार होते हैं।",
+      "pause_after": 0.5,
+      "facts": [
+        "f02"
+      ],
+      "action": "Subtitle appears; route line starts drawing Saigon-Taipei-Dairen on stylised map."
+    },
+    {
+      "id": "seg03",
+      "scene": "crash",
+      "text": "उसी दोपहर, Taiwan के Taihoku में plane crash हो जाता है।",
+      "tts": "उसी दोपहर, Taiwan के Tie-hoku में plane crash हो जाता है।",
+      "pause_after": 0.4,
+      "facts": [
+        "f03"
+      ],
+      "action": "Map marker pulses at Taipei; roar and crackle SFX on the word 'crashes'."
+    },
+    {
+      "id": "seg04",
+      "scene": "crash",
+      "text": "बुरी तरह झुलसे बोस hospital पहुँचते हैं। ज़्यादातर accounts कहते हैं, रात तक वे नहीं रहे।",
+      "tts": "बुरी तरह झुलसे बोस hospital पहुँचते हैं। ज़्यादातर accounts कहते हैं, रात तक वे नहीं रहे।",
+      "pause_after": 0.9,
+      "facts": [
+        "f04"
+      ],
+      "action": "Stat counter: 18 August 1945. Music drops to a held minor pad on 'dead'; longest pause."
+    },
+    {
+      "id": "seg05",
+      "scene": "aftermath",
+      "text": "Japanese radio उनकी मृत्यु की खबर देता है। अस्थियाँ सितंबर में Tokyo पहुँचती हैं।",
+      "tts": "Japanese radio उनकी मृत्यु की खबर देता है। अस्थियाँ सितंबर में Tokyo पहुँचती हैं।",
+      "pause_after": 0.3,
+      "facts": [
+        "f05"
+      ],
+      "action": "Radio-crackle SFX; map pans to Tokyo marker."
+    },
+    {
+      "id": "seg06",
+      "scene": "aftermath",
+      "text": "पूरे India में शक फैलता है।",
+      "tts": "पूरे India में शक फैलता है।",
+      "pause_after": 0.8,
+      "facts": [
+        "f06"
+      ],
+      "action": "Map pans to India; scattered markers appear; tension pad."
+    },
+    {
+      "id": "seg07",
+      "scene": "inquiries",
+      "text": "उन्नीस सौ छप्पन और सत्तर की inquiries मानती हैं कि crash में उनकी मृत्यु हुई। बोस के भाई असहमत हैं।",
+      "tts": "उन्नीस सौ छप्पन और सत्तर की inquiries मानती हैं कि crash में उनकी मृत्यु हुई। बोस के भाई असहमत हैं।",
+      "pause_after": 0.3,
+      "facts": [
+        "f07"
+      ],
+      "action": "Two cards slide in (1956, 1970) with 'died in crash'; a third coral 'dissent' card on the last word."
+    },
+    {
+      "id": "seg08",
+      "scene": "inquiries",
+      "text": "दो हज़ार पाँच में Mukherjee Commission कहता है कि वे crash में नहीं मरे, क्योंकि Taiwan के अनुसार कोई crash record नहीं हुआ। Government इसे reject करती है।",
+      "tts": "दो हज़ार पाँच में Mukherji Commission कहता है कि वे crash में नहीं मरे, क्योंकि Taiwan के अनुसार कोई crash record नहीं हुआ। Government इसे reject करती है।",
+      "pause_after": 0.8,
+      "facts": [
+        "f08"
+      ],
+      "action": "Third card (2005, 'did not die in the crash') in gold; footer notes government rejection."
+    },
+    {
+      "id": "seg09",
+      "scene": "ashes",
+      "text": "Commission ने Tokyo के Renkoji temple की अस्थियों को भी उनकी नहीं माना। Family अब भी DNA test माँगती है।",
+      "tts": "Commission ने Tokyo के Renko-ji temple की अस्थियों को भी उनकी नहीं माना। Family अब भी डीएनए test माँगती है।",
+      "pause_after": 0.4,
+      "facts": [
+        "f09"
+      ],
+      "action": "Tokyo marker with ring pulse; bell hit as the word 'ashes' lands. Commons still of the temple, if licence allows."
+    },
+    {
+      "id": "seg10",
+      "scene": "ashes",
+      "text": "Faizabad के एक साधु के Bose होने की अफ़वाह रही। एक commission को इसका कोई proof नहीं मिला।",
+      "tts": "Faizabad के एक साधु के Bose होने की अफ़वाह रही। एक commission को इसका कोई proof नहीं मिला।",
+      "pause_after": 0.7,
+      "facts": [
+        "f10"
+      ],
+      "action": "Faizabad marker appears; 'not established' stamp on the last clause."
+    },
+    {
+      "id": "seg11",
+      "scene": "outro",
+      "text": "दो हज़ार सोलह में India ने Netaji की files release करनी शुरू कीं। उसी साल एक minister ने कहा, government के पास सिर्फ़ circumstantial evidence है।",
+      "tts": "दो हज़ार सोलह में India ने Netaji की files release करनी शुरू कीं। उसी साल एक minister ने कहा, government के पास सिर्फ़ circumstantial evidence है।",
+      "pause_after": 0.4,
+      "facts": [
+        "f11"
+      ],
+      "action": "Stat counter 100 files; card stack builds."
+    },
+    {
+      "id": "seg12",
+      "scene": "outro",
+      "text": "ज़्यादातर accounts, उन्नीस सौ छियालीस की British inquiry समेत, मृत्यु Taipei में बताते हैं। फिर भी विवाद थमा नहीं।",
+      "tts": "ज़्यादातर accounts, उन्नीस सौ छियालीस की British inquiry समेत, मृत्यु Taipei में बताते हैं। फिर भी विवाद थमा नहीं।",
+      "pause_after": 1.0,
+      "facts": [
+        "f12"
+      ],
+      "action": "Music resolves; fade out over the final pause. Source footer."
+    }
+  ]
+}

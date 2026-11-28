@@ -37,11 +37,15 @@ jobs:
         run: |
           python generate_vo.py segments_hi.json audio_hi ${{ github.event.inputs.only }}
           python assemble_vo.py segments_hi.json audio_hi wav_hi _hi
+      - name: Hinglish cues + assemble
+        run: |
+          python generate_vo.py segments_hg.json audio_hg ${{ github.event.inputs.only }}
+          python assemble_vo.py segments_hg.json audio_hg wav_hg _hg
       - name: Commit outputs back to the branch
         working-directory: .
         run: |
           git config user.name "github-actions"
           git config user.email "actions@users.noreply.github.com"
-          git add -f bose-vo/audio bose-vo/wav bose-vo/audio_hi bose-vo/wav_hi bose-vo/narration*.wav bose-vo/timeline*.json bose-vo/cue_sheet*.csv
+          git add -f bose-vo/audio bose-vo/wav bose-vo/audio_hi bose-vo/wav_hi bose-vo/audio_hg bose-vo/wav_hg bose-vo/narration*.wav bose-vo/timeline*.json bose-vo/cue_sheet*.csv
           git commit -m "VO + Commons assets from Action [skip ci]" || echo "nothing to commit"
           git push origin HEAD:${{ github.ref_name }}
