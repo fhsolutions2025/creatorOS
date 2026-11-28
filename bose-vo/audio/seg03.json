@@ -1,0 +1,62 @@
+{
+  "id": "seg03",
+  "text": "At Taihoku, in Japanese-held Taiwan, the bomber crashes that afternoon.",
+  "tts": "At Tie-hoku, in Japanese-held Taiwan, the bomber crashes that afternoon.",
+  "voice": {
+    "id": "en-GB-RyanNeural",
+    "pitch": "-6Hz",
+    "rate": "-3%"
+  },
+  "words": [
+    {
+      "text": "At",
+      "start": 0.1,
+      "end": 0.331958
+    },
+    {
+      "text": "Tie-hoku",
+      "start": 0.344833,
+      "end": 1.027833
+    },
+    {
+      "text": "in",
+      "start": 1.298458,
+      "end": 1.465999
+    },
+    {
+      "text": "Japanese-held",
+      "start": 1.478875,
+      "end": 2.264958
+    },
+    {
+      "text": "Taiwan",
+      "start": 2.277833,
+      "end": 2.793291
+    },
+    {
+      "text": "the",
+      "start": 3.012375,
+      "end": 3.128375
+    },
+    {
+      "text": "bomber",
+      "start": 3.14125,
+      "end": 3.437625
+    },
+    {
+      "text": "crashes",
+      "start": 3.4505,
+      "end": 3.85
+    },
+    {
+      "text": "that",
+      "start": 3.862875,
+      "end": 4.043291
+    },
+    {
+      "text": "afternoon",
+      "start": 4.056166,
+      "end": 4.790707
+    }
+  ]
+}

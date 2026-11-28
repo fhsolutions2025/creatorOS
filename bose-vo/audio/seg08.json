@@ -1,0 +1,87 @@
+{
+  "id": "seg08",
+  "text": "In two thousand five, the Mukherjee Commission reports he did not. The government rejects it.",
+  "tts": "In two thousand five, the Mukherjee Commission reports he did not. The government rejects it.",
+  "voice": {
+    "id": "en-GB-RyanNeural",
+    "pitch": "-6Hz",
+    "rate": "-3%"
+  },
+  "words": [
+    {
+      "text": "In",
+      "start": 0.1,
+      "end": 0.293291
+    },
+    {
+      "text": "two",
+      "start": 0.306166,
+      "end": 0.499457
+    },
+    {
+      "text": "thousand",
+      "start": 0.512375,
+      "end": 0.937625
+    },
+    {
+      "text": "five",
+      "start": 0.9505,
+      "end": 1.465958
+    },
+    {
+      "text": "the",
+      "start": 1.620625,
+      "end": 1.710833
+    },
+    {
+      "text": "Mukherjee",
+      "start": 1.723708,
+      "end": 2.084541
+    },
+    {
+      "text": "Commission",
+      "start": 2.097416,
+      "end": 2.509791
+    },
+    {
+      "text": "reports",
+      "start": 2.522666,
+      "end": 2.986582
+    },
+    {
+      "text": "he",
+      "start": 2.9995,
+      "end": 3.102583
+    },
+    {
+      "text": "did",
+      "start": 3.115458,
+      "end": 3.308749
+    },
+    {
+      "text": "not",
+      "start": 3.321666,
+      "end": 3.708249
+    },
+    {
+      "text": "The",
+      "start": 4.598958,
+      "end": 4.766499
+    },
+    {
+      "text": "government",
+      "start": 4.779375,
+      "end": 5.230416
+    },
+    {
+      "text": "rejects",
+      "start": 5.243291,
+      "end": 5.707207
+    },
+    {
+      "text": "it",
+      "start": 5.720083,
+      "end": 5.964916
+    }
+  ]
+}

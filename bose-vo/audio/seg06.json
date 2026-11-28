@@ -1,0 +1,57 @@
+{
+  "id": "seg06",
+  "text": "Back in India, many simply refuse to believe it.",
+  "tts": "Back in India, many simply refuse to believe it.",
+  "voice": {
+    "id": "en-GB-RyanNeural",
+    "pitch": "-6Hz",
+    "rate": "-3%"
+  },
+  "words": [
+    {
+      "text": "Back",
+      "start": 0.1,
+      "end": 0.370625
+    },
+    {
+      "text": "in",
+      "start": 0.3835,
+      "end": 0.486583
+    },
+    {
+      "text": "India",
+      "start": 0.4995,
+      "end": 0.911875
+    },
+    {
+      "text": "many",
+      "start": 1.053625,
+      "end": 1.272708
+    },
+    {
+      "text": "simply",
+      "start": 1.285583,
+      "end": 1.633541
+    },
+    {
+      "text": "refuse",
+      "start": 1.646375,
+      "end": 2.110291
+    },
+    {
+      "text": "to",
+      "start": 2.123208,
+      "end": 2.213416
+    },
+    {
+      "text": "believe",
+      "start": 2.226291,
+      "end": 2.638666
+    },
+    {
+      "text": "it",
+      "start": 2.651541,
+      "end": 2.909291
+    }
+  ]
+}

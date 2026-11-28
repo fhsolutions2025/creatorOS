@@ -1,0 +1,97 @@
+{
+  "id": "seg07",
+  "text": "Inquiries in nineteen fifty-six and nineteen seventy conclude he died in the crash. Bose's own brother dissents.",
+  "tts": "Inquiries in nineteen fifty-six and nineteen seventy conclude he died in the crash. Bose's own brother dissents.",
+  "voice": {
+    "id": "en-GB-RyanNeural",
+    "pitch": "-6Hz",
+    "rate": "-3%"
+  },
+  "words": [
+    {
+      "text": "Inquiries",
+      "start": 0.1,
+      "end": 0.886083
+    },
+    {
+      "text": "in",
+      "start": 0.898958,
+      "end": 1.014958
+    },
+    {
+      "text": "nineteen",
+      "start": 1.027833,
+      "end": 1.440208
+    },
+    {
+      "text": "fifty-six",
+      "start": 1.453083,
+      "end": 2.084541
+    },
+    {
+      "text": "and",
+      "start": 2.097416,
+      "end": 2.226291
+    },
+    {
+      "text": "nineteen",
+      "start": 2.239166,
+      "end": 2.677291
+    },
+    {
+      "text": "seventy",
+      "start": 2.690208,
+      "end": 3.089708
+    },
+    {
+      "text": "conclude",
+      "start": 3.102583,
+      "end": 3.579374
+    },
+    {
+      "text": "he",
+      "start": 3.59225,
+      "end": 3.734
+    },
+    {
+      "text": "died",
+      "start": 3.746916,
+      "end": 4.094874
+    },
+    {
+      "text": "in",
+      "start": 4.10775,
+      "end": 4.185083
+    },
+    {
+      "text": "the",
+      "start": 4.197958,
+      "end": 4.262374
+    },
+    {
+      "text": "crash",
+      "start": 4.27525,
+      "end": 4.8165
+    },
+    {
+      "text": "Bose's",
+      "start": 5.707208,
+      "end": 6.158249
+    },
+    {
+      "text": "own",
+      "start": 6.171125,
+      "end": 6.377291
+    },
+    {
+      "text": "brother",
+      "start": 6.390208,
+      "end": 6.660833
+    },
+    {
+      "text": "dissents",
+      "start": 6.673708,
+      "end": 7.330916
+    }
+  ]
+}

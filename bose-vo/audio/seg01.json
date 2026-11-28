@@ -1,0 +1,72 @@
+{
+  "id": "seg01",
+  "text": "Japan has surrendered. But one man is still trying to get out.",
+  "tts": "Japan has surrendered. But one man is still trying to get out.",
+  "voice": {
+    "id": "en-GB-RyanNeural",
+    "pitch": "-6Hz",
+    "rate": "-3%"
+  },
+  "words": [
+    {
+      "text": "Japan",
+      "start": 0.1,
+      "end": 0.576791
+    },
+    {
+      "text": "has",
+      "start": 0.589708,
+      "end": 0.770124
+    },
+    {
+      "text": "surrendered",
+      "start": 0.783,
+      "end": 1.414458
+    },
+    {
+      "text": "But",
+      "start": 2.305166,
+      "end": 2.524249
+    },
+    {
+      "text": "one",
+      "start": 2.537125,
+      "end": 2.794875
+    },
+    {
+      "text": "man",
+      "start": 2.80775,
+      "end": 3.039708
+    },
+    {
+      "text": "is",
+      "start": 3.052583,
+      "end": 3.181458
+    },
+    {
+      "text": "still",
+      "start": 3.194333,
+      "end": 3.452083
+    },
+    {
+      "text": "trying",
+      "start": 3.464958,
+      "end": 3.761333
+    },
+    {
+      "text": "to",
+      "start": 3.774208,
+      "end": 3.851541
+    },
+    {
+      "text": "get",
+      "start": 3.864416,
+      "end": 4.057707
+    },
+    {
+      "text": "out",
+      "start": 4.070625,
+      "end": 4.470125
+    }
+  ]
+}

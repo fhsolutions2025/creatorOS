@@ -1,0 +1,97 @@
+{
+  "id": "seg10",
+  "text": "A hermit in Faizabad was long rumoured to be Bose. A commission found nothing to show it.",
+  "tts": "A hermit in Faizabad was long rumoured to be Bose. A commission found nothing to show it.",
+  "voice": {
+    "id": "en-GB-RyanNeural",
+    "pitch": "-6Hz",
+    "rate": "-3%"
+  },
+  "words": [
+    {
+      "text": "A",
+      "start": 0.1,
+      "end": 0.24175
+    },
+    {
+      "text": "hermit",
+      "start": 0.254625,
+      "end": 0.641208
+    },
+    {
+      "text": "in",
+      "start": 0.654125,
+      "end": 0.783
+    },
+    {
+      "text": "Faizabad",
+      "start": 0.795875,
+      "end": 1.465958
+    },
+    {
+      "text": "was",
+      "start": 1.478875,
+      "end": 1.646416
+    },
+    {
+      "text": "long",
+      "start": 1.659291,
+      "end": 1.942791
+    },
+    {
+      "text": "rumoured",
+      "start": 1.955666,
+      "end": 2.290707
+    },
+    {
+      "text": "to",
+      "start": 2.303625,
+      "end": 2.368041
+    },
+    {
+      "text": "be",
+      "start": 2.380916,
+      "end": 2.483999
+    },
+    {
+      "text": "Bose",
+      "start": 2.496916,
+      "end": 3.089707
+    },
+    {
+      "text": "A",
+      "start": 3.980416,
+      "end": 4.122166
+    },
+    {
+      "text": "commission",
+      "start": 4.135041,
+      "end": 4.547416
+    },
+    {
+      "text": "found",
+      "start": 4.560291,
+      "end": 4.882457
+    },
+    {
+      "text": "nothing",
+      "start": 4.895375,
+      "end": 5.230416
+    },
+    {
+      "text": "to",
+      "start": 5.243291,
+      "end": 5.333499
+    },
+    {
+      "text": "show",
+      "start": 5.346375,
+      "end": 5.578333
+    },
+    {
+      "text": "it",
+      "start": 5.59125,
+      "end": 5.836083
+    }
+  ]
+}

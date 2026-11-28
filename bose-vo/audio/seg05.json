@@ -1,0 +1,67 @@
+{
+  "id": "seg05",
+  "text": "Japanese radio announces his death. His ashes reach Tokyo in September.",
+  "tts": "Japanese radio announces his death. His ashes reach Tokyo in September.",
+  "voice": {
+    "id": "en-GB-RyanNeural",
+    "pitch": "-6Hz",
+    "rate": "-3%"
+  },
+  "words": [
+    {
+      "text": "Japanese",
+      "start": 0.1,
+      "end": 0.744333
+    },
+    {
+      "text": "radio",
+      "start": 0.757208,
+      "end": 1.221124
+    },
+    {
+      "text": "announces",
+      "start": 1.234,
+      "end": 1.749458
+    },
+    {
+      "text": "his",
+      "start": 1.762375,
+      "end": 1.955666
+    },
+    {
+      "text": "death",
+      "start": 1.968541,
+      "end": 2.458249
+    },
+    {
+      "text": "His",
+      "start": 3.348958,
+      "end": 3.619583
+    },
+    {
+      "text": "ashes",
+      "start": 3.632458,
+      "end": 4.019041
+    },
+    {
+      "text": "reach",
+      "start": 4.031958,
+      "end": 4.302583
+    },
+    {
+      "text": "Tokyo",
+      "start": 4.315458,
+      "end": 4.830916
+    },
+    {
+      "text": "in",
+      "start": 4.843833,
+      "end": 4.985583
+    },
+    {
+      "text": "September",
+      "start": 4.998458,
+      "end": 5.694333
+    }
+  ]
+}

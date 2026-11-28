@@ -1,0 +1,87 @@
+{
+  "id": "seg02",
+  "text": "Subhas Chandra Bose, leader of the Indian National Army, boards a Japanese bomber for Manchuria.",
+  "tts": "Subhas Chandra Bose, leader of the Indian National Army, boards a Japanese bomber for Manchuria.",
+  "voice": {
+    "id": "en-GB-RyanNeural",
+    "pitch": "-6Hz",
+    "rate": "-3%"
+  },
+  "words": [
+    {
+      "text": "Subhas",
+      "start": 0.1,
+      "end": 0.576791
+    },
+    {
+      "text": "Chandra",
+      "start": 0.589708,
+      "end": 0.976291
+    },
+    {
+      "text": "Bose",
+      "start": 0.989166,
+      "end": 1.427291
+    },
+    {
+      "text": "leader",
+      "start": 1.620625,
+      "end": 1.968583
+    },
+    {
+      "text": "of",
+      "start": 1.981458,
+      "end": 2.058791
+    },
+    {
+      "text": "the",
+      "start": 2.071666,
+      "end": 2.174749
+    },
+    {
+      "text": "Indian",
+      "start": 2.187625,
+      "end": 2.6
+    },
+    {
+      "text": "National",
+      "start": 2.612875,
+      "end": 3.038125
+    },
+    {
+      "text": "Army",
+      "start": 3.051041,
+      "end": 3.347416
+    },
+    {
+      "text": "boards",
+      "start": 3.59225,
+      "end": 3.888625
+    },
+    {
+      "text": "a",
+      "start": 3.901541,
+      "end": 3.978874
+    },
+    {
+      "text": "Japanese",
+      "start": 3.99175,
+      "end": 4.571666
+    },
+    {
+      "text": "bomber",
+      "start": 4.584541,
+      "end": 4.906707
+    },
+    {
+      "text": "for",
+      "start": 4.919583,
+      "end": 5.035583
+    },
+    {
+      "text": "Manchuria",
+      "start": 5.048458,
+      "end": 5.847416
+    }
+  ]
+}

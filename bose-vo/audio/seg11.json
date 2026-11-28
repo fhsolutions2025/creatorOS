@@ -1,0 +1,102 @@
+{
+  "id": "seg11",
+  "text": "In twenty sixteen, India began releasing its Netaji files. A minister said the government holds only circumstantial evidence.",
+  "tts": "In twenty sixteen, India began releasing its Netaji files. A minister said the government holds only circumstantial evidence.",
+  "voice": {
+    "id": "en-GB-RyanNeural",
+    "pitch": "-6Hz",
+    "rate": "-3%"
+  },
+  "words": [
+    {
+      "text": "In",
+      "start": 0.1,
+      "end": 0.293291
+    },
+    {
+      "text": "twenty",
+      "start": 0.306166,
+      "end": 0.615457
+    },
+    {
+      "text": "sixteen",
+      "start": 0.628333,
+      "end": 1.208249
+    },
+    {
+      "text": "India",
+      "start": 1.427333,
+      "end": 1.826833
+    },
+    {
+      "text": "began",
+      "start": 1.839708,
+      "end": 2.187666
+    },
+    {
+      "text": "releasing",
+      "start": 2.2005,
+      "end": 2.728833
+    },
+    {
+      "text": "its",
+      "start": 2.74175,
+      "end": 2.870625
+    },
+    {
+      "text": "Netaji",
+      "start": 2.8835,
+      "end": 3.398958
+    },
+    {
+      "text": "files",
+      "start": 3.411875,
+      "end": 4.094875
+    },
+    {
+      "text": "A",
+      "start": 4.985583,
+      "end": 5.127333
+    },
+    {
+      "text": "minister",
+      "start": 5.140208,
+      "end": 5.552583
+    },
+    {
+      "text": "said",
+      "start": 5.565458,
+      "end": 5.771624
+    },
+    {
+      "text": "the",
+      "start": 5.784541,
+      "end": 5.874749
+    },
+    {
+      "text": "government",
+      "start": 5.887625,
+      "end": 6.312875
+    },
+    {
+      "text": "holds",
+      "start": 6.325791,
+      "end": 6.583541
+    },
+    {
+      "text": "only",
+      "start": 6.596375,
+      "end": 6.867
+    },
+    {
+      "text": "circumstantial",
+      "start": 6.879916,
+      "end": 7.756207
+    },
+    {
+      "text": "evidence",
+      "start": 7.769083,
+      "end": 8.310333
+    }
+  ]
+}

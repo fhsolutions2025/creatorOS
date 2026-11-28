@@ -1,0 +1,92 @@
+{
+  "id": "seg09",
+  "text": "Relatives keep asking for a DNA test on the remains held at Renkoji, a Tokyo temple.",
+  "tts": "Relatives keep asking for a DNA test on the remains held at Renko-ji, a Tokyo temple.",
+  "voice": {
+    "id": "en-GB-RyanNeural",
+    "pitch": "-6Hz",
+    "rate": "-3%"
+  },
+  "words": [
+    {
+      "text": "Relatives",
+      "start": 0.1,
+      "end": 0.667
+    },
+    {
+      "text": "keep",
+      "start": 0.679916,
+      "end": 0.924749
+    },
+    {
+      "text": "asking",
+      "start": 0.937625,
+      "end": 1.362875
+    },
+    {
+      "text": "for",
+      "start": 1.375791,
+      "end": 1.517541
+    },
+    {
+      "text": "a",
+      "start": 1.530416,
+      "end": 1.607749
+    },
+    {
+      "text": "DNA",
+      "start": 1.620625,
+      "end": 2.136083
+    },
+    {
+      "text": "test",
+      "start": 2.148958,
+      "end": 2.509791
+    },
+    {
+      "text": "on",
+      "start": 2.522666,
+      "end": 2.625749
+    },
+    {
+      "text": "the",
+      "start": 2.638666,
+      "end": 2.703082
+    },
+    {
+      "text": "remains",
+      "start": 2.715958,
+      "end": 3.179874
+    },
+    {
+      "text": "held",
+      "start": 3.192791,
+      "end": 3.463416
+    },
+    {
+      "text": "at",
+      "start": 3.476291,
+      "end": 3.605166
+    },
+    {
+      "text": "Renko-ji",
+      "start": 3.618041,
+      "end": 4.326791
+    },
+    {
+      "text": "a",
+      "start": 4.533,
+      "end": 4.5845409
+    },
+    {
+      "text": "Tokyo",
+      "start": 4.597416,
+      "end": 5.074207
+    },
+    {
+      "text": "temple",
+      "start": 5.087125,
+      "end": 5.576833
+    }
+  ]
+}

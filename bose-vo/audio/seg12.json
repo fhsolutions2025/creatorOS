@@ -1,0 +1,72 @@
+{
+  "id": "seg12",
+  "text": "Most accounts place his death in Taipei. Yet the dispute never ended.",
+  "tts": "Most accounts place his death in Taipei. Yet the dispute never ended.",
+  "voice": {
+    "id": "en-GB-RyanNeural",
+    "pitch": "-6Hz",
+    "rate": "-3%"
+  },
+  "words": [
+    {
+      "text": "Most",
+      "start": 0.1,
+      "end": 0.460833
+    },
+    {
+      "text": "accounts",
+      "start": 0.473708,
+      "end": 0.834541
+    },
+    {
+      "text": "place",
+      "start": 0.847416,
+      "end": 1.130916
+    },
+    {
+      "text": "his",
+      "start": 1.143833,
+      "end": 1.298458
+    },
+    {
+      "text": "death",
+      "start": 1.311333,
+      "end": 1.620624
+    },
+    {
+      "text": "in",
+      "start": 1.6335,
+      "end": 1.762375
+    },
+    {
+      "text": "Taipei",
+      "start": 1.77525,
+      "end": 2.484
+    },
+    {
+      "text": "Yet",
+      "start": 3.37475,
+      "end": 3.593833
+    },
+    {
+      "text": "the",
+      "start": 3.606708,
+      "end": 3.684041
+    },
+    {
+      "text": "dispute",
+      "start": 3.696916,
+      "end": 4.147957
+    },
+    {
+      "text": "never",
+      "start": 4.160833,
+      "end": 4.470124
+    },
+    {
+      "text": "ended",
+      "start": 4.483,
+      "end": 4.921125
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "seg04",
+  "text": "Badly burned, Bose is taken to a military hospital. By night, most accounts say, he is dead.",
+  "tts": "Badly burned, Bose is taken to a military hospital. By night, most accounts say, he is dead.",
+  "voice": {
+    "id": "en-GB-RyanNeural",
+    "pitch": "-6Hz",
+    "rate": "-3%"
+  },
+  "words": [
+    {
+      "text": "Badly",
+      "start": 0.1,
+      "end": 0.576791
+    },
+    {
+      "text": "burned",
+      "start": 0.589708,
+      "end": 1.066499
+    },
+    {
+      "text": "Bose",
+      "start": 1.195375,
+      "end": 1.466
+    },
+    {
+      "text": "is",
+      "start": 1.478875,
+      "end": 1.6335
+    },
+    {
+      "text": "taken",
+      "start": 1.646375,
+      "end": 1.994333
+    },
+    {
+      "text": "to",
+      "start": 2.007208,
+      "end": 2.136083
+    },
+    {
+      "text": "a",
+      "start": 2.148958,
+      "end": 2.1876239
+    },
+    {
+      "text": "military",
+      "start": 2.2005,
+      "end": 2.677291
+    },
+    {
+      "text": "hospital",
+      "start": 2.690208,
+      "end": 3.360291
+    },
+    {
+      "text": "By",
+      "start": 4.251041,
+      "end": 4.444332
+    },
+    {
+      "text": "night",
+      "start": 4.457208,
+      "end": 4.895333
+    },
+    {
+      "text": "most",
+      "start": 5.05,
+      "end": 5.359291
+    },
+    {
+      "text": "accounts",
+      "start": 5.372166,
+      "end": 5.745874
+    },
+    {
+      "text": "say",
+      "start": 5.75875,
+      "end": 6.055125
+    },
+    {
+      "text": "he",
+      "start": 6.338666,
+      "end": 6.428874
+    },
+    {
+      "text": "is",
+      "start": 6.44175,
+      "end": 6.55775
+    },
+    {
+      "text": "dead",
+      "start": 6.570625,
+      "end": 6.970125
+    }
+  ]
+}
