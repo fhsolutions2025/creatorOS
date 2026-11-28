@@ -5,6 +5,7 @@ import json, math, os, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from scipy.ndimage import gaussian_filter
+import glob
 
 W, H, FPS, TAIL = 1280, 720, 30, 2.0
 tl = json.load(open("timeline.json")); sg = json.load(open("segments.json"))
@@ -36,6 +37,7 @@ def font(path, size, axes=None):
     return f
 F_H = font(GEL, 54, [600]); F_HT = font(GEL, 88, [600]); F_SUB = font(DMS, 28, [14, 400]); F_CAP = font(DMS, 31, [14, 500])
 F_YEAR = font(GEL, 64, [600]); F_NAME = font(DMS, 25, [14, 600]); F_BODY = font(DMS, 26, [14, 400]); F_FOOT = font(DMS, 15, [14, 400])
+F_CAP_B = font(DMS, 34, [14, 700]); EMPH = {'dead.', 'not,', 'ended.'}
 F_STAT = font(GEL, 72, [600]); F_LAB = font(DMS, 17, [14, 600]); F_MAP = font(DMS, 15, [14, 500]); F_BIGMARK = font(GEL, 20, [600])
 
 clamp = lambda x, a=0.0, b=1.0: max(a, min(b, x))
@@ -74,15 +76,17 @@ def blend_rect(ov, box, fill, radius=14, outline=None):
 def draw_caption(ov, d, tg):
     for i, c in enumerate(CHUNKS):
         if SHOW[i] <= tg < HIDE[i]:
-            ws = [F_CAP.getlength(t[0]) for t in c]; sp = F_CAP.getlength(" ")
+            fs = [F_CAP_B if t[0] in EMPH else F_CAP for t in c]
+            ws = [fs[k].getlength(t[0]) for k, t in enumerate(c)]; sp = F_CAP.getlength(" ")
             tw = sum(ws) + sp * (len(c) - 1); x = (W - tw) / 2
             blend_rect(ov, (x - 26, 630, x + tw + 26, 690), (6, 8, 14, 165), 18)
             for j, t in enumerate(c):
                 nxt = c[j + 1][1] if j + 1 < len(c) else t[2] + 0.2
                 a = ease3((tg - t[1]) / 0.2)
                 if a > 0:
-                    col = GOLD if t[1] <= tg < nxt else WHITE
-                    d.text((x, 644 + 12 * (1 - a)), t[0], font=F_CAP, fill=col + (int(255 * a),))
+                    cur = t[1] <= tg < nxt; emph = t[0] in EMPH
+                    col = GOLD if cur else (CORAL if emph else WHITE)
+                    d.text((x, 644 + 12 * (1 - a) - (2 if emph else 0)), t[0], font=fs[j], fill=col + (int(255 * a),))
                 x += ws[j] + sp
             return
 
@@ -157,58 +161,130 @@ SCENE_FOOT = {
     "aftermath": "Sources: Newslaundry, Wikipedia, SCMP. Stylised graticule: positions approximate, no coastlines drawn.",
     "inquiries": "Sources: Lok Sabha reply, Scroll, MHA reply, ThePrint. Year of Mukherjee report as given by Testbook; sources differ on its wording.",
     "ashes": "Sources: SCMP, ThePrint, Lok Mat Times, Deccan Herald. The Sahai report was covered differently in 2017 and 2019; the 2019 findings are shown.",
-    "outro": "Sources: National Archives of India, Dawn, Scroll, The Wire. Figures are as reported; the 'circumstantial evidence' remark is a minister's statement.",
+    "outro": "Sources: National Archives of India, Dawn, Scroll, The Wire. The 'circumstantial evidence' remark is a 2016 ministerial statement.",
 }
+
+
+def ki21(d, cx, cy, ang, sc=1.0, col=(244, 240, 232), a=255):
+    """Top-down twin-engine bomber silhouette (stylised, Ki-21-like), nose along +x, rotated by ang."""
+    P = {"fus": [(34, 0), (24, -3.2), (-26, -2.6), (-38, -1.2), (-38, 1.2), (-26, 2.6), (24, 3.2)],
+         "wingL": [(8, -3), (-2, -37), (-8, -37), (-12, -3)], "wingR": [(8, 3), (-2, 37), (-8, 37), (-12, 3)],
+         "tail": [(-28, -1.5), (-36, -13), (-40, -13), (-38, -1.5)], "tailR": [(-28, 1.5), (-36, 13), (-40, 13), (-38, 1.5)],
+         "engL": [(14, -13), (14, -9.5), (-6, -9.5), (-6, -13)], "engR": [(14, 13), (14, 9.5), (-6, 9.5), (-6, 13)]}
+    ca, sa = math.cos(ang), math.sin(ang)
+    for k, pts in P.items():
+        q = [(cx + sc * (x * ca - y * sa), cy + sc * (x * sa + y * ca)) for x, y in pts]
+        d.polygon(q, fill=col + (a,))
+
+def lerp2(a, b, p): return (a[0] + (b[0] - a[0]) * p, a[1] + (b[1] - a[1]) * p)
+
+def embers(d, pt, t, t0, seed=7, n=26):
+    if t < t0: return
+    rng = np.random.default_rng(seed); u = t - t0
+    for k in range(n):
+        ang = rng.uniform(-math.pi, 0); sp = rng.uniform(25, 90); life = rng.uniform(0.9, 1.8)
+        if u > life: continue
+        x = pt[0] + math.cos(ang) * sp * u; y = pt[1] + math.sin(ang) * sp * u + 18 * u * u
+        a = int(220 * (1 - u / life)); r = 2 + (k % 2)
+        d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 170 + k % 60, 80, a))
+
+def shock(d, pt, t, t0):
+    for k in range(2):
+        u = (t - t0 - 0.18 * k) / 0.9
+        if 0 < u < 1:
+            r = 10 + 90 * ease3(u); d.ellipse((pt[0] - r, pt[1] - r, pt[0] + r, pt[1] + r), outline=CORAL + (int(230 * (1 - u)),), width=3)
+
+def dashed(d, a, b, col, p=1.0, dash=10, gap=8):
+    L = math.dist(a, b) * p; u = 0
+    while u < L:
+        e = min(L, u + dash); d.line((lerp2(a, b, u / math.dist(a, b)), lerp2(a, b, e / math.dist(a, b))), fill=col, width=3); u += dash + gap
+
+ARCH = None
+def archive_still():
+    global ARCH
+    if ARCH is None:
+        fs = sorted(glob.glob("commons/images/000_*"))
+        im = Image.open(fs[0]).convert("RGB"); w, h = im.size; cw = int(w * 0.8); ch = int(cw * 9 / 16)
+        ARCH = im.crop((0, 0, cw, min(ch, h)))
+    return ARCH
+
+def draw_archive(a, t, dur):
+    """Dimmed, duotone Ken Burns of the National Archives gate behind the outro; returns nothing, edits uint8 frame in place."""
+    im = archive_still(); w, h = im.size; z = 1.0 + 0.06 * (t / dur); cw, ch = w / z, h / z
+    box = (0, 0, cw, ch); fr = im.resize((W, H), Image.BILINEAR, box=box)
+    g = np.asarray(fr.convert("L"), np.float32)[..., None] / 255.0
+    tone = g * np.array([120, 205, 200], np.float32) * 0.9 + (1 - g) * np.array([8, 16, 26], np.float32)
+    al = 0.30 * ease3(t / 1.0) * (1 - clamp((t - (dur - 1.0)) / 1.0))
+    a[..., :3] = np.clip(a[..., :3].astype(np.float32) * (1 - al) + tone * al, 0, 255).astype(np.uint8)
 
 def diagram(name, ov, d, t):
     if name == "title": return
     panel(ov)
+    if name == "outro": d.text((84, 562), "Photo: Pinakpani, CC BY-SA 4.0, via Wikimedia Commons.  Sounds: Wikimedia Commons (CC0 / public domain).", font=F_FOOT, fill=WHITE + (120,))
     if t > 0.8: footer(d, SCENE_FOOT[name], t)
     if name == "crash":
         ext = (100, 130, 8, 42); r = (80, 200, 640, 570); pr, s = mapper(r, ext); graticule(d, pr, ext)
         pts = [pr(108.2, 16.05), pr(121.5, 25.0), pr(121.6, 38.9)]
-        route(d, pts, ease3((t - 0.3) / 1.8), GOLD)
-        marker(d, pts[0], "Tourane (Da Nang)", t, 0.3, TEAL, False, 14, -4)
-        marker(d, pts[2], "Dairen (planned)", t, 2.0, TEAL, False, -190, -34)
-        tc = L("seg03", 7, "crash"); marker(d, pts[1], "Taihoku", t, tc, CORAL, True, 16, -8)
+        tc = L("seg03", 7, "crash"); t0 = 0.2
+        pf = clamp((t - t0) / (tc - t0)); pf = pf * pf * (3 - 2 * pf)           # smoothstep along the Tourane-Taihoku leg
+        marker(d, pts[0], "Tourane (Da Nang)", t, 0.0, TEAL, False, -30, 16)
+        if pf > 0:
+            head = lerp2(pts[0], pts[1], pf); d.line((pts[0], head), fill=GOLD + (120,), width=2)
+            ang = math.atan2(pts[1][1] - pts[0][1], pts[1][0] - pts[0][0])
+            for k in range(1, 22):                                                # contrail: fading puffs behind the aircraft
+                q = lerp2(head, pts[0], min(1, k * 0.012 / max(pf, 1e-3) * 0.0 + k * 0.016))
+                if math.dist(q, head) > 4: d.ellipse((q[0] - 2, q[1] - 2, q[0] + 2, q[1] + 2), fill=WHITE + (int(110 * (1 - k / 22)),))
+            if t < tc: ki21(d, head[0], head[1], ang, 0.55 + 0.1 * math.sin(t * 3), WHITE, 255)   # the plane only appears while it flies
+        if t >= tc:
+            dashed(d, pts[1], pts[2], WHITE + (110,), ease3((t - tc - 0.6) / 1.4))
+            marker(d, pts[2], "Dairen (planned)", t, tc + 0.6, TEAL, False, -190, -34)
+            embers(d, pts[1], t, tc); shock(d, pts[1], t, tc)
+        marker(d, pts[1], "Taihoku", t, tc, CORAL, True, 16, -8)
         td = L("seg04", 16, "crash")
-        card(ov, d, t, 0.6, (690, 206, 1196, 356), "18 Aug 1945", "Bomber leaves Tourane", ["Heading for Manchuria via Taihoku"], TEAL, compact=True)
+        card(ov, d, t, 0.6, (690, 206, 1196, 356), "18 Aug 1945", "Flight toward Manchuria", ["Via Taihoku; start point disputed"], TEAL, compact=True)
         card(ov, d, t, tc, (690, 372, 1196, 552), "Crash", "Taihoku, Japanese-held Taiwan", ["That afternoon", ("Most accounts: dead by night", td)], CORAL, compact=True)
     elif name == "aftermath":
         ext = (70, 145, 5, 45); r = (80, 200, 1200, 570); pr, s = mapper(r, ext); graticule(d, pr, ext)
         delhi, tai, tok = pr(77.2, 28.6), pr(121.5, 25.0), pr(139.7, 35.7)
         marker(d, tai, "Taihoku", t, 0.0, CORAL, False, -40, 14)
-        t5 = L("seg05", 0, "aftermath"); marker(d, tok, "Tokyo", t, t5, GOLD, True, -24, -52)
+        t5 = L("seg05", 0, "aftermath"); marker(d, tok, "Tokyo", t, t5, GOLD, False, -24, -52)
+        for k in range(3):
+            u = ((t - t5 - 0.55 * k) % 2.2) / 2.2
+            if t > t5 + 0.55 * k and t < t5 + 3.4: rr = 8 + 70 * u; d.ellipse((tok[0] - rr, tok[1] - rr, tok[0] + rr, tok[1] + rr), outline=GOLD + (int(170 * (1 - u)),), width=2)
         ta = L("seg05", 6, "aftermath"); arc = ease3((t - ta) / 1.2)
         if arc > 0: route(d, [tai, tok], arc, GOLD, 3)
         for k, ln in enumerate(["Radio announces death;", "ashes arrive 7 Sept"]): d.text((tok[0] + 20, tok[1] - 8 + 20 * k), ln, font=F_MAP, fill=WHITE + (int(230 * clamp((t - t5) / 0.5)),))
-        t6 = L("seg06", 0, "aftermath"); marker(d, delhi, "India: many refuse to believe it", t, t6, TEAL, True, 14, -34)
+        t6 = L("seg06", 0, "aftermath"); marker(d, delhi, "India: doubt spreads", t, t6, TEAL, True, 14, -34)
     elif name == "inquiries":
         T7 = L("seg07", 0, "inquiries"); T8 = L("seg08", 0, "inquiries")
         card(ov, d, t, T7, (84, 226, 424, 480), "1956", "Shah Nawaz Committee", ["Died in the", "plane crash"], TEAL)
         card(ov, d, t, T7 + 0.5, (450, 226, 790, 480), "1970", "Khosla Commission", ["Died in the", "plane crash"], TEAL)
-        card(ov, d, t, T8, (816, 226, 1196, 480), "2005", "Mukherjee Commission", ["Did not die in", "the crash"], GOLD)
+        card(ov, d, t, T8, (816, 226, 1196, 480), "2005", "Mukherjee Commission", ["Did not die in the crash.", "Taiwan: no crash recorded."], GOLD)
         td = L("seg07", 14, "inquiries"); p = ease3((t - td) / 0.6)
         if p > 0:
             blend_rect(ov, (84, 500, 470, 548), (14, 18, 30, int(230 * p)), 12, outline=CORAL + (int(220 * p),))
             d.text((100, 511), "Dissent: Suresh Chandra Bose", font=F_NAME, fill=CORAL + (int(255 * p),))
-        tr = L("seg08", 12, "inquiries"); p = ease3((t - tr) / 0.6)
+        tr = L("seg08", 20, "inquiries"); p = ease3((t - tr) / 0.6)
         if p > 0:
             blend_rect(ov, (816, 500, 1196, 548), (14, 18, 30, int(230 * p)), 12, outline=WHITE + (int(160 * p),))
             d.text((832, 511), "Government did not accept it", font=F_NAME, fill=WHITE + (int(255 * p),))
     elif name == "ashes":
         T9 = L("seg09", 0, "ashes"); T10 = L("seg10", 0, "ashes")
-        card(ov, d, t, T9, (84, 226, 620, 520), "Renkoji", "Temple, Tokyo", ["Holds the ashes since 1945.", "Relatives ask for a DNA test."], GOLD)
+        card(ov, d, t, T9, (84, 226, 620, 520), "Renkoji", "Temple, Tokyo", ["Commission: ashes not his.", "Relatives ask for a DNA test."], GOLD)
         card(ov, d, t, T10, (660, 226, 1196, 520), "Faizabad", "A hermit, d. 1985", ["Long rumoured to be Bose.", "Commission: nothing to show it."], TEAL)
+        rng = np.random.default_rng(11)
+        for k in range(30):
+            x0 = 100 + rng.random() * 500; ph = rng.random(); sp = 14 + rng.random() * 14; u = (t - T9 - 0.4 + ph * 6) % 6
+            if t > T9 + 0.4: d.ellipse((x0 + 8 * math.sin(u * 1.3 + k), 520 - sp * u, x0 + 8 * math.sin(u * 1.3 + k) + 3, 523 - sp * u), fill=WHITE + (int(60 * (1 - u / 6)),))
         ts = L("seg10", 12, "ashes"); p = ease3((t - ts) / 0.5)
         if p > 0:
             blend_rect(ov, (900, 530, 1196, 572), (14, 18, 30, int(230 * p)), 12, outline=CORAL + (int(220 * p),))
             d.text((918, 538), "NOT ESTABLISHED", font=F_NAME, fill=CORAL + (int(255 * p),))
     elif name == "outro":
-        T11 = L("seg11", 0, "outro"); Tm = L("seg11", 10, "outro"); T12 = L("seg12", 0, "outro")
+        T11 = L("seg11", 0, "outro"); Tm = L("seg11", 12, "outro"); T12 = L("seg12", 0, "outro")
         for i, (t0, col, head, body) in enumerate([(T11, TEAL, "2016: India begins releasing its Netaji files", "100 files placed in the public domain on 23 January 2016."),
-                                                    (Tm, GOLD, "A minister: only circumstantial evidence", "Not direct evidence of his death, as the minister put it."),
-                                                    (T12, WHITE, "Most accounts: he died in Taipei", "Yet the dispute never ended.")]):
+                                                    (Tm, GOLD, "A minister, 2016: only circumstantial evidence", "Not direct evidence of his death, as the minister put it."),
+                                                    (T12, WHITE, "Most accounts, incl. a 1946 British inquiry: Taipei", "Yet the dispute never ended.")]):
             p = ease3((t - t0) / 0.6)
             if p > 0:
                 y0 = 206 + i * 122 + 40 * (1 - p)
@@ -244,9 +320,19 @@ def background(A, t, f):
 
 def frame(name, A, f, era, g):
     t = (f - SF[ORDER.index(name)]) / FPS; tg = f / FPS
-    a = np.empty((H, W, 4), np.uint8); a[..., :3] = background(A, t, f); a[..., 3] = 255
-    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
+    a = np.empty((H, W, 4), np.uint8); bg = background(A, t, f).astype(np.float32)
+    bg *= 1 + 0.012 * math.sin(tg * 7.3) + 0.008 * math.sin(tg * 13.1 + 1)            # film flicker
+    rr = np.random.default_rng(5000 + f)
+    for _ in range(5):                                                                   # dust specks
+        x, y = int(rr.integers(0, W - 3)), int(rr.integers(0, H - 3)); bg[y:y + rr.integers(1, 3), x:x + rr.integers(1, 4)] += rr.integers(25, 70)
+    if (f // 17) % 6 == 0 and f % 17 < 2: bg[:, int(rr.integers(0, W)):][:, :1] += 28   # rare vertical scratch
+    a[..., :3] = np.clip(bg, 0, 255).astype(np.uint8); a[..., 3] = 255
     m = META[name]; dur = (SF[ORDER.index(name) + 1] - SF[ORDER.index(name)]) / FPS
+    if name == "outro": draw_archive(a, t, dur)
+    if name != "title" and t < 0.45:                                                     # warm light-leak transition
+        lk = math.exp(-t / 0.13) * np.linspace(1, 0.15, W, dtype=np.float32)[None, :, None] * np.array([90, 60, 30], np.float32)
+        a[..., :3] = np.clip(a[..., :3].astype(np.float32) + lk, 0, 255).astype(np.uint8)
+    ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(ov)
     if name == "title":
         for i, line in enumerate(["The Vanishing", "of Netaji"]):
             x = (W - F_HT.getlength(line)) / 2; letters(d, line, F_HT, x, 220 + i * 100, t, 0.4 + i * 0.5, WHITE, fade=(dur - 1.2, dur - 0.4), rise=40)
@@ -256,10 +342,16 @@ def frame(name, A, f, era, g):
         letters(d, m["heading"], F_H, 60, 52, t, 0.2, WHITE); letters(d, m["sub"], F_SUB, 60, 124, t, 0.7, GOLD, rise=22)
         if name in STATS: stat(d, t, STATS[name])
     draw_caption(ov, d, tg)
-    img = Image.alpha_composite(Image.fromarray(a, "RGBA"), ov).convert("RGB")
-    fade = ease3(t / 0.3) if name != "title" else 1.0
-    if name == "outro": fade *= 1 - clamp((t - (dur - 1.0)) / 1.0)
-    if fade < 1: img = Image.eval(img, lambda v: int(v * fade))
+    out = np.asarray(Image.alpha_composite(Image.fromarray(a, "RGBA"), ov).convert("RGB"))
+    ts = tg - wstart("seg03", 7)                                                         # crash: short shake + RGB split (the one loud moment)
+    if 0 <= ts < 0.5:
+        dx = int(round(7 * math.exp(-ts * 8) * math.sin(ts * 70))); dy = int(round(5 * math.exp(-ts * 8) * math.cos(ts * 63)))
+        out = np.roll(out, (dy, dx), (0, 1))
+        if ts < 0.2: out = out.copy(); out[..., 0] = np.roll(out[..., 0], 4, 1); out[..., 2] = np.roll(out[..., 2], -4, 1)
+    img = Image.fromarray(np.ascontiguousarray(out))
+    if name == "outro":
+        fade = 1 - clamp((t - (dur - 1.0)) / 1.0)
+        if fade < 1: img = Image.eval(img, lambda v: int(v * fade))
     return img
 
 def render_scene(name):

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Seeded score + SFX, ducked under the real narration. Writes mix.wav (48 kHz stereo 16-bit). Deterministic."""
-import json
+import json, subprocess
 import numpy as np
 from scipy.io import wavfile
 from scipy.signal import butter, lfilter
@@ -103,24 +103,60 @@ for i, name in enumerate(order):
     if i > 0:
         w = bp(rng.uniform(-1, 1, SR), 400, 2500) * np.hanning(SR); put(sfx, w, s0 - 0.5, 0.18)
 
-# narration-linked SFX
-rng = np.random.default_rng(2000)
-put(sfx, roar(3.0, rng), wt("seg03", 7), 0.35); put(sfx, crackle(2.5, rng), wt("seg03", 7) + 0.3, 0.25)
-put(sfx, crackle(1.5, rng, 90), segs["seg05"]["start"] - 0.1, 0.12)
-put(sfx, bell(196, 3.5), wt("seg09", 9), 0.22)
-put(sfx, drum(0.7, 70, rng), wt("seg07", 16), 0.3)
-put(sfx, bell(392, 4.0), wt("seg12", 8) , 0.18)
+# ---- helpers for Commons samples + new synth effects ----
+def load(path, maxdur=None):
+    cmd = ["ffmpeg", "-v", "error", "-i", path, "-ac", "1", "-ar", str(SR)] + (["-t", str(maxdur)] if maxdur else []) + ["-f", "f32le", "-"]
+    x = np.frombuffer(subprocess.run(cmd, capture_output=True, check=True).stdout, np.float32).copy()
+    return x / (np.max(np.abs(x)) + 1e-9)
 
-# duck music under speech (about 8 dB)
-e = uniform_filter1d(np.abs(nar), int(0.18 * SR)); e = np.clip(e / 0.06, 0, 1)
-e = uniform_filter1d(e, int(0.25 * SR))
-music = music / (np.max(np.abs(music)) + 1e-9) * 0.7 * 0.30 * (1 - 0.6 * e)
+def engine(d, rng):
+    t = tt(d); f = 52 + 14 * (t / d)                         # blade-pass climbs as it flies
+    ph = 2 * np.pi * np.cumsum(f) / SR; x = np.zeros_like(t)
+    for k in range(1, 8): x += np.sin(k * ph + rng.uniform(0, 6.28)) / k
+    x *= 1 + 0.25 * np.sin(2 * np.pi * 9 * t)                # beating between the two engines
+    x += 0.5 * lp(rng.uniform(-1, 1, len(t)), 700)
+    x = lp(x, 1100); x /= np.max(np.abs(x)) + 1e-9
+    return x * np.minimum(1, t / 0.8) * (0.35 + 0.65 * t / d)
+
+def creak(d, rng):
+    t = tt(d); n = rng.uniform(-1, 1, len(t)); out = np.zeros_like(t)
+    for lo in (300, 700, 1500):
+        out += bp(n, lo, lo * 1.6) * (0.5 + 0.5 * np.sin(2 * np.pi * (3 + lo / 400) * t))
+    return out / np.max(np.abs(out)) * np.exp(-t * 2.2)
+
+def riser(d, rng):
+    n = bp(rng.uniform(-1, 1, int(d * SR)), 800, 4000); return n * np.linspace(0, 1, len(n)) ** 2
+
+rng = np.random.default_rng(2000)
+tc = wt("seg03", 7)
+# plane in the air from the start of the crash scene until the crash; cut hard on impact
+eng = engine(tc - (starts[1] + 0.2), rng); eng[-int(0.04 * SR):] *= np.linspace(1, 0, int(0.04 * SR)); put(sfx, eng, starts[1] + 0.2, 0.30)
+put(sfx, drum(0.9, 60, rng), tc, 0.38); put(sfx, creak(1.6, rng), tc + 0.05, 0.22); put(sfx, roar(2.6, rng), tc + 0.1, 0.22)
+put(sfx, crackle(2.0, rng), tc + 0.5, 0.10)
+# radio: Commons CC0 static sample (086), band-limited and looped, under 'Japanese radio announces...'
+st = bp(load("commons/audio/086_Static_B_wav.wav"), 300, 3500); reps = int(2.2 * SR / len(st)) + 1
+loop = np.concatenate([st] * reps)[: int(2.2 * SR)] * env(int(2.2 * SR), 0.2, 0.5); put(sfx, loop, segs["seg05"]["start"] - 0.2, 0.16)
+# inquiries: Commons public-domain clock tick (097) as a quiet time-passing bed
+ck = load("commons/audio/097_Clock_ticking_ogg.ogg", 12); ck = ck * env(len(ck), 0.5, 1.0); put(sfx, ck, starts[3] + 0.5, 0.07)
+# card taps (soft) at each reveal
+for sid, i in (("seg07", 0), ("seg07", 3), ("seg08", 0), ("seg09", 0), ("seg10", 0), ("seg11", 0), ("seg11", 10), ("seg12", 0)): put(sfx, tick(rng), wt(sid, i), 0.10)
+put(sfx, drum(0.4, 80, rng), wt("seg10", 12), 0.22)          # 'NOT ESTABLISHED' stamp
+put(sfx, bell(196, 3.5), wt("seg09", 8), 0.16)              # Renkoji bell
+put(sfx, bell(392, 4.0), wt("seg12", 8), 0.14)
+for i in range(1, len(order)):                                 # restrained transitions: low impact + short riser
+    put(sfx, drum(0.9, 55, rng), starts[i], 0.14); put(sfx, riser(1.0, rng), starts[i] - 1.0, 0.07)
+
+# duck: music about 14 dB under speech, effects about 8 dB
+e = uniform_filter1d(np.abs(nar), int(0.18 * SR)); e = np.clip(e / 0.06, 0, 1); e = uniform_filter1d(e, int(0.25 * SR))
+music = music / (np.max(np.abs(music)) + 1e-9) * 0.7 * 0.16 * (1 - 0.8 * e)
+sfx = sfx * (1 - 0.6 * e)
 bus = music + sfx
-# stereo: Haas 17 ms on right + three comb taps (music/sfx bus only; voice stays dry)
 L = bus.copy(); R = np.concatenate([np.zeros(int(0.017 * SR)), bus])[:N]
 for dly, g in ((0.11, 0.25), (0.19, 0.18), (0.31, 0.12)):
     k = int(dly * SR); L[k:] += bus[:-k] * g; R[k:] += bus[:-k] * g
 L += nar; R += nar
 out = np.stack([L, R], 1); out *= 0.89 / np.max(np.abs(out))
 wavfile.write("mix.wav", SR, (out * 32767).astype(np.int16))
-print(f"mix.wav {T:.2f}s; scene starts {[round(x,2) for x in starts]}")
+act = np.abs(nar) > 0.02; m = out.mean(1) - nar * (0.89 / np.max(np.abs(np.stack([L, R], 1))))
+db = lambda x: 20 * np.log10(np.sqrt(np.mean(x ** 2)) + 1e-9)
+print(f"mix.wav {T:.2f}s; voice-vs-bed gap during speech: {db(nar[act]*0.89/np.max(np.abs(np.stack([L,R],1)))) - db(m[act]):.1f} dB")
