@@ -1,0 +1,40 @@
+name: Bose VO (edge-tts)
+on:
+  workflow_dispatch:
+    inputs:
+      only:
+        description: "Optional cue ids to regenerate, e.g. 'seg03 seg09' (blank = all)"
+        required: false
+        default: ""
+  push:
+    branches: [bose-vo]
+    paths: ["bose-vo/**", ".github/workflows/bose-vo.yml"]
+permissions:
+  contents: write
+defaults:
+  run:
+    working-directory: bose-vo
+jobs:
+  vo:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: python -m pip install edge-tts==7.3.1 numpy scipy
+      - name: Voice catalog check (fails fast if Ryan is unavailable)
+        run: edge-tts --list-voices | grep -E "en-GB-RyanNeural"
+      - name: Synthesise cues + word timings
+        run: python generate_vo.py ${{ github.event.inputs.only }}
+      - name: Trim, level-match, pause, cue sheet
+        run: python assemble_vo.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: vo-assets
+          path: |
+            bose-vo/audio/
+            bose-vo/wav/
+            bose-vo/narration.wav
+            bose-vo/timeline.json
+            bose-vo/cue_sheet.csv

@@ -1,0 +1,71 @@
+{
+  "title": "The Vanishing of Netaji",
+  "scenes": [
+    {
+      "id": "title",
+      "era": "title",
+      "heading": "The Vanishing of Netaji",
+      "sub": "Subhas Chandra Bose, August 1945",
+      "narration": "Japan has surrendered. But one man is still trying to get out. Subhas Chandra Bose, leader of the Indian National Army, boards a Japanese bomber for Manchuria.",
+      "segments": [
+        "seg01",
+        "seg02"
+      ]
+    },
+    {
+      "id": "crash",
+      "era": "disaster",
+      "heading": "18 August 1945",
+      "sub": "Taihoku, Taiwan",
+      "narration": "At Taihoku, in Japanese-held Taiwan, the bomber crashes that afternoon. Badly burned, Bose is taken to a military hospital. By night, most accounts say, he is dead.",
+      "segments": [
+        "seg03",
+        "seg04"
+      ]
+    },
+    {
+      "id": "aftermath",
+      "era": "industrial",
+      "heading": "Death announced, doubt begins",
+      "sub": "Tokyo and India, 1945",
+      "narration": "Japanese radio announces his death. His ashes reach Tokyo in September. Back in India, many simply refuse to believe it.",
+      "segments": [
+        "seg05",
+        "seg06"
+      ]
+    },
+    {
+      "id": "inquiries",
+      "era": "medieval",
+      "heading": "Three inquiries",
+      "sub": "1956, 1970, 2005",
+      "narration": "Inquiries in nineteen fifty-six and nineteen seventy conclude he died in the crash. Bose's own brother dissents. In two thousand five, the Mukherjee Commission reports he did not. The government rejects it.",
+      "segments": [
+        "seg07",
+        "seg08"
+      ]
+    },
+    {
+      "id": "ashes",
+      "era": "ancient",
+      "heading": "Ashes and a hermit",
+      "sub": "Renkoji and Faizabad",
+      "narration": "Relatives keep asking for a DNA test on the remains held at Renkoji, a Tokyo temple. A hermit in Faizabad was long rumoured to be Bose. A commission found nothing to show it.",
+      "segments": [
+        "seg09",
+        "seg10"
+      ]
+    },
+    {
+      "id": "outro",
+      "era": "outro",
+      "heading": "What the files did not settle",
+      "sub": "Evidence versus belief",
+      "narration": "In twenty sixteen, India began releasing its Netaji files. A minister said the government holds only circumstantial evidence. Most accounts place his death in Taipei. Yet the dispute never ended.",
+      "segments": [
+        "seg11",
+        "seg12"
+      ]
+    }
+  ]
+}

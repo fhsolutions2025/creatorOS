@@ -1,0 +1,180 @@
+{
+  "title": "The Vanishing of Netaji",
+  "voice": {
+    "id": "en-GB-RyanNeural",
+    "pitch": "-6Hz",
+    "rate": "-3%"
+  },
+  "scenes": [
+    {
+      "id": "title",
+      "era": "title",
+      "heading": "The Vanishing of Netaji",
+      "sub": "Subhas Chandra Bose, August 1945"
+    },
+    {
+      "id": "crash",
+      "era": "disaster",
+      "heading": "18 August 1945",
+      "sub": "Taihoku, Taiwan"
+    },
+    {
+      "id": "aftermath",
+      "era": "industrial",
+      "heading": "Death announced, doubt begins",
+      "sub": "Tokyo and India, 1945"
+    },
+    {
+      "id": "inquiries",
+      "era": "medieval",
+      "heading": "Three inquiries",
+      "sub": "1956, 1970, 2005"
+    },
+    {
+      "id": "ashes",
+      "era": "ancient",
+      "heading": "Ashes and a hermit",
+      "sub": "Renkoji and Faizabad"
+    },
+    {
+      "id": "outro",
+      "era": "outro",
+      "heading": "What the files did not settle",
+      "sub": "Evidence versus belief"
+    }
+  ],
+  "segments": [
+    {
+      "id": "seg01",
+      "scene": "title",
+      "text": "Japan has surrendered. But one man is still trying to get out.",
+      "tts": "Japan has surrendered. But one man is still trying to get out.",
+      "pause_after": 0.6,
+      "facts": [
+        "f01"
+      ],
+      "action": "Dark title card; heading letters rise in; low drone."
+    },
+    {
+      "id": "seg02",
+      "scene": "title",
+      "text": "Subhas Chandra Bose, leader of the Indian National Army, boards a Japanese bomber for Manchuria.",
+      "tts": "Subhas Chandra Bose, leader of the Indian National Army, boards a Japanese bomber for Manchuria.",
+      "pause_after": 0.5,
+      "facts": [
+        "f02"
+      ],
+      "action": "Subtitle appears; route line starts drawing Saigon-Taipei-Dairen on stylised map."
+    },
+    {
+      "id": "seg03",
+      "scene": "crash",
+      "text": "At Taihoku, in Japanese-held Taiwan, the bomber crashes that afternoon.",
+      "tts": "At Tie-hoku, in Japanese-held Taiwan, the bomber crashes that afternoon.",
+      "pause_after": 0.4,
+      "facts": [
+        "f03"
+      ],
+      "action": "Map marker pulses at Taipei; roar and crackle SFX on the word 'crashes'."
+    },
+    {
+      "id": "seg04",
+      "scene": "crash",
+      "text": "Badly burned, Bose is taken to a military hospital. By night, most accounts say, he is dead.",
+      "tts": "Badly burned, Bose is taken to a military hospital. By night, most accounts say, he is dead.",
+      "pause_after": 0.9,
+      "facts": [
+        "f04"
+      ],
+      "action": "Stat counter: 18 August 1945. Music drops to a held minor pad on 'dead'; longest pause."
+    },
+    {
+      "id": "seg05",
+      "scene": "aftermath",
+      "text": "Japanese radio announces his death. His ashes reach Tokyo in September.",
+      "tts": "Japanese radio announces his death. His ashes reach Tokyo in September.",
+      "pause_after": 0.3,
+      "facts": [
+        "f05"
+      ],
+      "action": "Radio-crackle SFX; map pans to Tokyo marker."
+    },
+    {
+      "id": "seg06",
+      "scene": "aftermath",
+      "text": "Back in India, many simply refuse to believe it.",
+      "tts": "Back in India, many simply refuse to believe it.",
+      "pause_after": 0.8,
+      "facts": [
+        "f06"
+      ],
+      "action": "Map pans to India; scattered markers appear; tension pad."
+    },
+    {
+      "id": "seg07",
+      "scene": "inquiries",
+      "text": "Inquiries in nineteen fifty-six and nineteen seventy conclude he died in the crash. Bose's own brother dissents.",
+      "tts": "Inquiries in nineteen fifty-six and nineteen seventy conclude he died in the crash. Bose's own brother dissents.",
+      "pause_after": 0.3,
+      "facts": [
+        "f07"
+      ],
+      "action": "Two cards slide in (1956, 1970) with 'died in crash'; a third coral 'dissent' card on the last word."
+    },
+    {
+      "id": "seg08",
+      "scene": "inquiries",
+      "text": "In two thousand five, the Mukherjee Commission reports he did not. The government rejects it.",
+      "tts": "In two thousand five, the Mukherjee Commission reports he did not. The government rejects it.",
+      "pause_after": 0.8,
+      "facts": [
+        "f08"
+      ],
+      "action": "Third card (2005, 'did not die in the crash') in gold; footer notes government rejection."
+    },
+    {
+      "id": "seg09",
+      "scene": "ashes",
+      "text": "Relatives keep asking for a DNA test on the remains held at Renkoji, a Tokyo temple.",
+      "tts": "Relatives keep asking for a DNA test on the remains held at Renko-ji, a Tokyo temple.",
+      "pause_after": 0.4,
+      "facts": [
+        "f09"
+      ],
+      "action": "Tokyo marker with ring pulse; bell hit as the word 'ashes' lands. Commons still of the temple, if licence allows."
+    },
+    {
+      "id": "seg10",
+      "scene": "ashes",
+      "text": "A hermit in Faizabad was long rumoured to be Bose. A commission found nothing to show it.",
+      "tts": "A hermit in Faizabad was long rumoured to be Bose. A commission found nothing to show it.",
+      "pause_after": 0.7,
+      "facts": [
+        "f10"
+      ],
+      "action": "Faizabad marker appears; 'not established' stamp on the last clause."
+    },
+    {
+      "id": "seg11",
+      "scene": "outro",
+      "text": "In twenty sixteen, India began releasing its Netaji files. A minister said the government holds only circumstantial evidence.",
+      "tts": "In twenty sixteen, India began releasing its Netaji files. A minister said the government holds only circumstantial evidence.",
+      "pause_after": 0.4,
+      "facts": [
+        "f11"
+      ],
+      "action": "Stat counter 100 files; card stack builds."
+    },
+    {
+      "id": "seg12",
+      "scene": "outro",
+      "text": "Most accounts place his death in Taipei. Yet the dispute never ended.",
+      "tts": "Most accounts place his death in Taipei. Yet the dispute never ended.",
+      "pause_after": 1.0,
+      "facts": [
+        "f12"
+      ],
+      "action": "Music resolves; fade out over the final pause. Source footer."
+    }
+  ]
+}
