@@ -1,7 +1,7 @@
 {
   "id": "seg09",
-  "text": "Relatives keep asking for a DNA test on the remains held at Renkoji, a Tokyo temple.",
-  "tts": "Relatives keep asking for a DNA test on the remains held at Renko-ji, a Tokyo temple.",
+  "text": "It also judges the ashes at Renkoji, a Tokyo temple, not his. Relatives still ask for a DNA test.",
+  "tts": "It also judges the ashes at Renko-ji, a Tokyo temple, not his. Relatives still ask for a DNA test.",
   "voice": {
     "id": "en-GB-RyanNeural",
     "pitch": "-6Hz",
@@ -9,84 +9,99 @@
   },
   "words": [
     {
-      "text": "Relatives",
+      "text": "It",
       "start": 0.1,
-      "end": 0.667
+      "end": 0.306166
     },
     {
-      "text": "keep",
-      "start": 0.679916,
-      "end": 0.924749
+      "text": "also",
+      "start": 0.319083,
+      "end": 0.654124
     },
     {
-      "text": "asking",
-      "start": 0.937625,
-      "end": 1.362875
-    },
-    {
-      "text": "for",
-      "start": 1.375791,
-      "end": 1.517541
-    },
-    {
-      "text": "a",
-      "start": 1.530416,
-      "end": 1.607749
-    },
-    {
-      "text": "DNA",
-      "start": 1.620625,
-      "end": 2.136083
-    },
-    {
-      "text": "test",
-      "start": 2.148958,
-      "end": 2.509791
-    },
-    {
-      "text": "on",
-      "start": 2.522666,
-      "end": 2.625749
+      "text": "judges",
+      "start": 0.667,
+      "end": 1.09225
     },
     {
       "text": "the",
-      "start": 2.638666,
-      "end": 2.703082
+      "start": 1.105166,
+      "end": 1.208249
     },
     {
-      "text": "remains",
-      "start": 2.715958,
-      "end": 3.179874
-    },
-    {
-      "text": "held",
-      "start": 3.192791,
-      "end": 3.463416
+      "text": "ashes",
+      "start": 1.221125,
+      "end": 1.581958
     },
     {
       "text": "at",
-      "start": 3.476291,
-      "end": 3.605166
+      "start": 1.594833,
+      "end": 1.710833
     },
     {
       "text": "Renko-ji",
-      "start": 3.618041,
-      "end": 4.326791
+      "start": 1.723708,
+      "end": 2.432458
     },
     {
       "text": "a",
-      "start": 4.533,
-      "end": 4.5845409
+      "start": 2.703083,
+      "end": 2.767499
     },
     {
       "text": "Tokyo",
-      "start": 4.597416,
-      "end": 5.074207
+      "start": 2.780416,
+      "end": 3.295874
     },
     {
       "text": "temple",
-      "start": 5.087125,
-      "end": 5.576833
+      "start": 3.30875,
+      "end": 3.785541
+    },
+    {
+      "text": "not",
+      "start": 3.99175,
+      "end": 4.210833
+    },
+    {
+      "text": "his",
+      "start": 4.223708,
+      "end": 4.661833
+    },
+    {
+      "text": "Relatives",
+      "start": 5.552583,
+      "end": 6.119583
+    },
+    {
+      "text": "still",
+      "start": 6.132458,
+      "end": 6.390208
+    },
+    {
+      "text": "ask",
+      "start": 6.403083,
+      "end": 6.673708
+    },
+    {
+      "text": "for",
+      "start": 6.686583,
+      "end": 6.802583
+    },
+    {
+      "text": "a",
+      "start": 6.815458,
+      "end": 6.892791
+    },
+    {
+      "text": "DNA",
+      "start": 6.905666,
+      "end": 7.395374
+    },
+    {
+      "text": "test",
+      "start": 7.40825,
+      "end": 7.97525
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "seg06",
-  "text": "Back in India, many simply refuse to believe it.",
-  "tts": "Back in India, many simply refuse to believe it.",
+  "text": "Across India, doubt spreads.",
+  "tts": "Across India, doubt spreads.",
   "voice": {
     "id": "en-GB-RyanNeural",
     "pitch": "-6Hz",
@@ -9,49 +9,24 @@
   },
   "words": [
     {
-      "text": "Back",
+      "text": "Across",
       "start": 0.1,
-      "end": 0.370625
-    },
-    {
-      "text": "in",
-      "start": 0.3835,
-      "end": 0.486583
+      "end": 0.538125
     },
     {
       "text": "India",
-      "start": 0.4995,
-      "end": 0.911875
+      "start": 0.551041,
+      "end": 1.002082
     },
     {
-      "text": "many",
-      "start": 1.053625,
-      "end": 1.272708
+      "text": "doubt",
+      "start": 1.195375,
+      "end": 1.478875
     },
     {
-      "text": "simply",
-      "start": 1.285583,
-      "end": 1.633541
-    },
-    {
-      "text": "refuse",
-      "start": 1.646375,
+      "text": "spreads",
+      "start": 1.49175,
       "end": 2.110291
-    },
-    {
-      "text": "to",
-      "start": 2.123208,
-      "end": 2.213416
-    },
-    {
-      "text": "believe",
-      "start": 2.226291,
-      "end": 2.638666
-    },
-    {
-      "text": "it",
-      "start": 2.651541,
-      "end": 2.909291
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "id": "seg08",
-  "text": "In two thousand five, the Mukherjee Commission reports he did not. The government rejects it.",
-  "tts": "In two thousand five, the Mukherjee Commission reports he did not. The government rejects it.",
+  "text": "In two thousand five, the Mukherjee Commission reports he did not, citing Taiwan's reply that no crash was recorded. The government rejects it.",
+  "tts": "In two thousand five, the Mukherjee Commission reports he did not, citing Taiwan's reply that no crash was recorded. The government rejects it.",
   "voice": {
     "id": "en-GB-RyanNeural",
     "pitch": "-6Hz",
@@ -11,77 +11,117 @@
     {
       "text": "In",
       "start": 0.1,
-      "end": 0.293291
+      "end": 0.280416
     },
     {
       "text": "two",
-      "start": 0.306166,
-      "end": 0.499457
+      "start": 0.293291,
+      "end": 0.486582
     },
     {
       "text": "thousand",
-      "start": 0.512375,
-      "end": 0.937625
+      "start": 0.4995,
+      "end": 0.92475
     },
     {
       "text": "five",
-      "start": 0.9505,
-      "end": 1.465958
+      "start": 0.937625,
+      "end": 1.427333
     },
     {
       "text": "the",
-      "start": 1.620625,
-      "end": 1.710833
+      "start": 1.581958,
+      "end": 1.672166
     },
     {
       "text": "Mukherjee",
-      "start": 1.723708,
-      "end": 2.084541
+      "start": 1.685041,
+      "end": 2.058749
     },
     {
       "text": "Commission",
-      "start": 2.097416,
-      "end": 2.509791
+      "start": 2.071666,
+      "end": 2.484041
     },
     {
       "text": "reports",
-      "start": 2.522666,
-      "end": 2.986582
+      "start": 2.496916,
+      "end": 2.960832
     },
     {
       "text": "he",
-      "start": 2.9995,
-      "end": 3.102583
+      "start": 2.973708,
+      "end": 3.063916
     },
     {
       "text": "did",
-      "start": 3.115458,
-      "end": 3.308749
+      "start": 3.076791,
+      "end": 3.244332
     },
     {
       "text": "not",
-      "start": 3.321666,
-      "end": 3.708249
+      "start": 3.257208,
+      "end": 3.540708
+    },
+    {
+      "text": "citing",
+      "start": 3.721125,
+      "end": 4.120625
+    },
+    {
+      "text": "Taiwan's",
+      "start": 4.1335,
+      "end": 4.636083
+    },
+    {
+      "text": "reply",
+      "start": 4.648958,
+      "end": 4.996916
+    },
+    {
+      "text": "that",
+      "start": 5.009791,
+      "end": 5.203082
+    },
+    {
+      "text": "no",
+      "start": 5.215958,
+      "end": 5.422124
+    },
+    {
+      "text": "crash",
+      "start": 5.435041,
+      "end": 5.808749
+    },
+    {
+      "text": "was",
+      "start": 5.821666,
+      "end": 6.002082
+    },
+    {
+      "text": "recorded",
+      "start": 6.014958,
+      "end": 6.659291
     },
     {
       "text": "The",
-      "start": 4.598958,
-      "end": 4.766499
+      "start": 7.55,
+      "end": 7.717541
     },
     {
       "text": "government",
-      "start": 4.779375,
-      "end": 5.230416
+      "start": 7.730416,
+      "end": 8.181457
     },
     {
       "text": "rejects",
-      "start": 5.243291,
-      "end": 5.707207
+      "start": 8.194333,
+      "end": 8.658249
     },
     {
       "text": "it",
-      "start": 5.720083,
-      "end": 5.964916
+      "start": 8.671125,
+      "end": 8.915958
     }
   ]
 }

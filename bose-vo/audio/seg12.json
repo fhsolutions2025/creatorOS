@@ -1,7 +1,7 @@
 {
   "id": "seg12",
-  "text": "Most accounts place his death in Taipei. Yet the dispute never ended.",
-  "tts": "Most accounts place his death in Taipei. Yet the dispute never ended.",
+  "text": "Most accounts, including a British inquiry of nineteen forty-six, place his death in Taipei. Yet the dispute never ended.",
+  "tts": "Most accounts, including a British inquiry of nineteen forty-six, place his death in Taipei. Yet the dispute never ended.",
   "voice": {
     "id": "en-GB-RyanNeural",
     "pitch": "-6Hz",
@@ -11,62 +11,97 @@
     {
       "text": "Most",
       "start": 0.1,
-      "end": 0.460833
+      "end": 0.473708
     },
     {
       "text": "accounts",
-      "start": 0.473708,
-      "end": 0.834541
+      "start": 0.486583,
+      "end": 0.963374
+    },
+    {
+      "text": "including",
+      "start": 1.169583,
+      "end": 1.646374
+    },
+    {
+      "text": "a",
+      "start": 1.659291,
+      "end": 1.723707
+    },
+    {
+      "text": "British",
+      "start": 1.736583,
+      "end": 2.097416
+    },
+    {
+      "text": "inquiry",
+      "start": 2.110291,
+      "end": 2.703082
+    },
+    {
+      "text": "of",
+      "start": 2.715958,
+      "end": 2.819041
+    },
+    {
+      "text": "nineteen",
+      "start": 2.831958,
+      "end": 3.308749
+    },
+    {
+      "text": "forty-six",
+      "start": 3.321666,
+      "end": 4.069082
     },
     {
       "text": "place",
-      "start": 0.847416,
-      "end": 1.130916
+      "start": 4.262375,
+      "end": 4.545875
     },
     {
       "text": "his",
-      "start": 1.143833,
-      "end": 1.298458
+      "start": 4.55875,
+      "end": 4.726291
     },
     {
       "text": "death",
-      "start": 1.311333,
-      "end": 1.620624
+      "start": 4.739166,
+      "end": 5.061332
     },
     {
       "text": "in",
-      "start": 1.6335,
-      "end": 1.762375
+      "start": 5.074208,
+      "end": 5.203083
     },
     {
       "text": "Taipei",
-      "start": 1.77525,
-      "end": 2.484
+      "start": 5.215958,
+      "end": 5.847416
     },
     {
       "text": "Yet",
-      "start": 3.37475,
-      "end": 3.593833
+      "start": 6.738125,
+      "end": 6.957208
     },
     {
       "text": "the",
-      "start": 3.606708,
-      "end": 3.684041
+      "start": 6.970083,
+      "end": 7.047416
     },
     {
       "text": "dispute",
-      "start": 3.696916,
-      "end": 4.147957
+      "start": 7.060291,
+      "end": 7.511332
     },
     {
       "text": "never",
-      "start": 4.160833,
-      "end": 4.470124
+      "start": 7.524208,
+      "end": 7.833499
     },
     {
       "text": "ended",
-      "start": 4.483,
-      "end": 4.921125
+      "start": 7.846375,
+      "end": 8.2845
     }
   ]
 }

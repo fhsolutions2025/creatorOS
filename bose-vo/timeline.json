@@ -1,5 +1,5 @@
 {
-  "total": 75.046,
+  "total": 83.738,
   "segments": [
     {
       "id": "seg01",
@@ -380,589 +380,664 @@
       "id": "seg06",
       "scene": "aftermath",
       "start": 30.208,
-      "end": 33.061,
+      "end": 32.29,
       "pause_after": 0.8,
-      "gain_db": -0.9,
+      "gain_db": -1.5,
       "words": [
         {
-          "text": "Back",
-          "start": 30.13,
-          "end": 30.401
-        },
-        {
-          "text": "in",
-          "start": 30.414,
-          "end": 30.517
+          "text": "Across",
+          "start": 30.146,
+          "end": 30.584
         },
         {
           "text": "India",
-          "start": 30.53,
-          "end": 30.942
+          "start": 30.597,
+          "end": 31.048
         },
         {
-          "text": "many",
-          "start": 31.084,
-          "end": 31.303
+          "text": "doubt",
+          "start": 31.241,
+          "end": 31.525
         },
         {
-          "text": "simply",
-          "start": 31.316,
-          "end": 31.664
-        },
-        {
-          "text": "refuse",
-          "start": 31.677,
-          "end": 32.14
-        },
-        {
-          "text": "to",
-          "start": 32.153,
-          "end": 32.244
-        },
-        {
-          "text": "believe",
-          "start": 32.256,
-          "end": 32.669
-        },
-        {
-          "text": "it",
-          "start": 32.682,
-          "end": 32.939
+          "text": "spreads",
+          "start": 31.537,
+          "end": 32.156
         }
       ]
     },
     {
       "id": "seg07",
       "scene": "inquiries",
-      "start": 33.861,
-      "end": 41.134,
+      "start": 33.09,
+      "end": 40.363,
       "pause_after": 0.3,
       "gain_db": -0.4,
       "words": [
         {
           "text": "Inquiries",
-          "start": 33.783,
-          "end": 34.569
+          "start": 33.012,
+          "end": 33.798
         },
         {
           "text": "in",
-          "start": 34.582,
-          "end": 34.698
+          "start": 33.811,
+          "end": 33.927
         },
         {
           "text": "nineteen",
-          "start": 34.711,
-          "end": 35.123
+          "start": 33.94,
+          "end": 34.352
         },
         {
           "text": "fifty-six",
-          "start": 35.136,
-          "end": 35.767
+          "start": 34.365,
+          "end": 34.996
         },
         {
           "text": "and",
-          "start": 35.78,
-          "end": 35.909
+          "start": 35.009,
+          "end": 35.138
         },
         {
           "text": "nineteen",
-          "start": 35.922,
-          "end": 36.36
+          "start": 35.151,
+          "end": 35.589
         },
         {
           "text": "seventy",
-          "start": 36.373,
-          "end": 36.773
+          "start": 35.602,
+          "end": 36.002
         },
         {
           "text": "conclude",
-          "start": 36.785,
-          "end": 37.262
+          "start": 36.014,
+          "end": 36.491
         },
         {
           "text": "he",
-          "start": 37.275,
-          "end": 37.417
+          "start": 36.504,
+          "end": 36.646
         },
         {
           "text": "died",
-          "start": 37.43,
-          "end": 37.778
+          "start": 36.659,
+          "end": 37.007
         },
         {
           "text": "in",
-          "start": 37.791,
-          "end": 37.868
+          "start": 37.02,
+          "end": 37.097
         },
         {
           "text": "the",
-          "start": 37.881,
-          "end": 37.945
+          "start": 37.11,
+          "end": 37.174
         },
         {
           "text": "crash",
-          "start": 37.958,
-          "end": 38.499
+          "start": 37.187,
+          "end": 37.728
         },
         {
           "text": "Bose's",
-          "start": 39.39,
-          "end": 39.841
+          "start": 38.619,
+          "end": 39.07
         },
         {
           "text": "own",
-          "start": 39.854,
-          "end": 40.06
+          "start": 39.083,
+          "end": 39.289
         },
         {
           "text": "brother",
-          "start": 40.073,
-          "end": 40.344
+          "start": 39.302,
+          "end": 39.573
         },
         {
           "text": "dissents",
-          "start": 40.357,
-          "end": 41.014
+          "start": 39.586,
+          "end": 40.243
         }
       ]
     },
     {
       "id": "seg08",
       "scene": "inquiries",
-      "start": 41.434,
-      "end": 47.339,
+      "start": 40.663,
+      "end": 49.514,
       "pause_after": 0.8,
-      "gain_db": -0.9,
+      "gain_db": -0.5,
       "words": [
         {
           "text": "In",
-          "start": 41.358,
-          "end": 41.551
+          "start": 40.587,
+          "end": 40.768
         },
         {
           "text": "two",
-          "start": 41.564,
-          "end": 41.757
+          "start": 40.781,
+          "end": 40.974
         },
         {
           "text": "thousand",
-          "start": 41.77,
-          "end": 42.195
+          "start": 40.987,
+          "end": 41.412
         },
         {
           "text": "five",
-          "start": 42.208,
-          "end": 42.724
+          "start": 41.425,
+          "end": 41.915
         },
         {
           "text": "the",
-          "start": 42.878,
-          "end": 42.969
+          "start": 42.069,
+          "end": 42.159
         },
         {
           "text": "Mukherjee",
-          "start": 42.981,
-          "end": 43.342
+          "start": 42.172,
+          "end": 42.546
         },
         {
           "text": "Commission",
-          "start": 43.355,
-          "end": 43.768
+          "start": 42.559,
+          "end": 42.971
         },
         {
           "text": "reports",
-          "start": 43.78,
-          "end": 44.244
+          "start": 42.984,
+          "end": 43.448
         },
         {
           "text": "he",
-          "start": 44.257,
-          "end": 44.36
+          "start": 43.461,
+          "end": 43.551
         },
         {
           "text": "did",
-          "start": 44.373,
-          "end": 44.566
+          "start": 43.564,
+          "end": 43.732
         },
         {
           "text": "not",
-          "start": 44.579,
-          "end": 44.966
+          "start": 43.744,
+          "end": 44.028
+        },
+        {
+          "text": "citing",
+          "start": 44.208,
+          "end": 44.608
+        },
+        {
+          "text": "Taiwan's",
+          "start": 44.621,
+          "end": 45.123
+        },
+        {
+          "text": "reply",
+          "start": 45.136,
+          "end": 45.484
+        },
+        {
+          "text": "that",
+          "start": 45.497,
+          "end": 45.69
+        },
+        {
+          "text": "no",
+          "start": 45.703,
+          "end": 45.909
+        },
+        {
+          "text": "crash",
+          "start": 45.922,
+          "end": 46.296
+        },
+        {
+          "text": "was",
+          "start": 46.309,
+          "end": 46.489
+        },
+        {
+          "text": "recorded",
+          "start": 46.502,
+          "end": 47.147
         },
         {
           "text": "The",
-          "start": 45.857,
-          "end": 46.024
+          "start": 48.037,
+          "end": 48.205
         },
         {
           "text": "government",
-          "start": 46.037,
-          "end": 46.488
+          "start": 48.218,
+          "end": 48.669
         },
         {
           "text": "rejects",
-          "start": 46.501,
-          "end": 46.965
+          "start": 48.682,
+          "end": 49.145
         },
         {
           "text": "it",
-          "start": 46.978,
-          "end": 47.223
+          "start": 49.158,
+          "end": 49.403
         }
       ]
     },
     {
       "id": "seg09",
       "scene": "ashes",
-      "start": 48.139,
-      "end": 53.655,
+      "start": 50.314,
+      "end": 58.226,
       "pause_after": 0.4,
-      "gain_db": -0.4,
+      "gain_db": -0.7,
       "words": [
         {
-          "text": "Relatives",
-          "start": 48.065,
-          "end": 48.632
+          "text": "It",
+          "start": 50.228,
+          "end": 50.434
         },
         {
-          "text": "keep",
-          "start": 48.645,
-          "end": 48.89
+          "text": "also",
+          "start": 50.447,
+          "end": 50.782
         },
         {
-          "text": "asking",
-          "start": 48.903,
-          "end": 49.328
-        },
-        {
-          "text": "for",
-          "start": 49.341,
-          "end": 49.483
-        },
-        {
-          "text": "a",
-          "start": 49.495,
-          "end": 49.573
-        },
-        {
-          "text": "DNA",
-          "start": 49.586,
-          "end": 50.101
-        },
-        {
-          "text": "test",
-          "start": 50.114,
-          "end": 50.475
-        },
-        {
-          "text": "on",
-          "start": 50.488,
-          "end": 50.591
+          "text": "judges",
+          "start": 50.795,
+          "end": 51.22
         },
         {
           "text": "the",
-          "start": 50.604,
-          "end": 50.668
+          "start": 51.233,
+          "end": 51.336
         },
         {
-          "text": "remains",
-          "start": 50.681,
-          "end": 51.145
-        },
-        {
-          "text": "held",
-          "start": 51.158,
-          "end": 51.428
+          "text": "ashes",
+          "start": 51.349,
+          "end": 51.71
         },
         {
           "text": "at",
-          "start": 51.441,
-          "end": 51.57
+          "start": 51.722,
+          "end": 51.838
         },
         {
           "text": "Renko-ji",
-          "start": 51.583,
-          "end": 52.292
+          "start": 51.851,
+          "end": 52.56
         },
         {
           "text": "a",
-          "start": 52.498,
-          "end": 52.55
+          "start": 52.831,
+          "end": 52.895
         },
         {
           "text": "Tokyo",
-          "start": 52.562,
-          "end": 53.039
+          "start": 52.908,
+          "end": 53.424
         },
         {
           "text": "temple",
-          "start": 53.052,
-          "end": 53.542
+          "start": 53.436,
+          "end": 53.913
+        },
+        {
+          "text": "not",
+          "start": 54.119,
+          "end": 54.338
+        },
+        {
+          "text": "his",
+          "start": 54.351,
+          "end": 54.789
+        },
+        {
+          "text": "Relatives",
+          "start": 55.68,
+          "end": 56.247
+        },
+        {
+          "text": "still",
+          "start": 56.26,
+          "end": 56.518
+        },
+        {
+          "text": "ask",
+          "start": 56.531,
+          "end": 56.801
+        },
+        {
+          "text": "for",
+          "start": 56.814,
+          "end": 56.93
+        },
+        {
+          "text": "a",
+          "start": 56.943,
+          "end": 57.02
+        },
+        {
+          "text": "DNA",
+          "start": 57.033,
+          "end": 57.523
+        },
+        {
+          "text": "test",
+          "start": 57.536,
+          "end": 58.103
         }
       ]
     },
     {
       "id": "seg10",
       "scene": "ashes",
-      "start": 54.055,
-      "end": 59.831,
+      "start": 58.626,
+      "end": 64.408,
       "pause_after": 0.7,
       "gain_db": -0.5,
       "words": [
         {
           "text": "A",
-          "start": 53.974,
-          "end": 54.115
+          "start": 58.545,
+          "end": 58.686
         },
         {
           "text": "hermit",
-          "start": 54.128,
-          "end": 54.515
+          "start": 58.699,
+          "end": 59.086
         },
         {
           "text": "in",
-          "start": 54.528,
-          "end": 54.657
+          "start": 59.099,
+          "end": 59.228
         },
         {
           "text": "Faizabad",
-          "start": 54.669,
-          "end": 55.34
+          "start": 59.241,
+          "end": 59.911
         },
         {
           "text": "was",
-          "start": 55.352,
-          "end": 55.52
+          "start": 59.924,
+          "end": 60.091
         },
         {
           "text": "long",
-          "start": 55.533,
-          "end": 55.816
+          "start": 60.104,
+          "end": 60.387
         },
         {
           "text": "rumoured",
-          "start": 55.829,
-          "end": 56.164
+          "start": 60.4,
+          "end": 60.735
         },
         {
           "text": "to",
-          "start": 56.177,
-          "end": 56.242
+          "start": 60.748,
+          "end": 60.813
         },
         {
           "text": "be",
-          "start": 56.254,
-          "end": 56.358
+          "start": 60.826,
+          "end": 60.929
         },
         {
           "text": "Bose",
-          "start": 56.37,
-          "end": 56.963
+          "start": 60.942,
+          "end": 61.534
         },
         {
           "text": "A",
-          "start": 57.854,
-          "end": 57.996
+          "start": 62.425,
+          "end": 62.567
         },
         {
           "text": "commission",
-          "start": 58.009,
-          "end": 58.421
+          "start": 62.58,
+          "end": 62.992
         },
         {
           "text": "found",
-          "start": 58.434,
-          "end": 58.756
+          "start": 63.005,
+          "end": 63.327
         },
         {
           "text": "nothing",
-          "start": 58.769,
-          "end": 59.104
+          "start": 63.34,
+          "end": 63.675
         },
         {
           "text": "to",
-          "start": 59.117,
-          "end": 59.207
+          "start": 63.688,
+          "end": 63.778
         },
         {
           "text": "show",
-          "start": 59.22,
-          "end": 59.452
+          "start": 63.791,
+          "end": 64.023
         },
         {
           "text": "it",
-          "start": 59.465,
-          "end": 59.71
+          "start": 64.036,
+          "end": 64.281
         }
       ]
     },
     {
       "id": "seg11",
       "scene": "outro",
-      "start": 60.531,
-      "end": 68.781,
+      "start": 65.108,
+      "end": 74.109,
       "pause_after": 0.4,
-      "gain_db": -0.2,
+      "gain_db": -0.3,
       "words": [
         {
           "text": "In",
-          "start": 60.446,
-          "end": 60.64
+          "start": 65.024,
+          "end": 65.217
         },
         {
           "text": "twenty",
-          "start": 60.653,
-          "end": 60.962
+          "start": 65.23,
+          "end": 65.54
         },
         {
           "text": "sixteen",
-          "start": 60.975,
-          "end": 61.555
+          "start": 65.552,
+          "end": 66.132
         },
         {
           "text": "India",
-          "start": 61.774,
-          "end": 62.173
+          "start": 66.351,
+          "end": 66.751
         },
         {
           "text": "began",
-          "start": 62.186,
-          "end": 62.534
+          "start": 66.764,
+          "end": 67.112
         },
         {
           "text": "releasing",
-          "start": 62.547,
-          "end": 63.075
+          "start": 67.125,
+          "end": 67.653
         },
         {
           "text": "its",
-          "start": 63.088,
-          "end": 63.217
+          "start": 67.666,
+          "end": 67.795
         },
         {
           "text": "Netaji",
-          "start": 63.23,
-          "end": 63.745
+          "start": 67.808,
+          "end": 68.323
         },
         {
           "text": "files",
-          "start": 63.758,
-          "end": 64.441
+          "start": 68.336,
+          "end": 69.019
         },
         {
-          "text": "A",
-          "start": 65.332,
-          "end": 65.474
+          "text": "That",
+          "start": 69.91,
+          "end": 70.154
+        },
+        {
+          "text": "year",
+          "start": 70.167,
+          "end": 70.541
+        },
+        {
+          "text": "a",
+          "start": 70.786,
+          "end": 70.825
         },
         {
           "text": "minister",
-          "start": 65.487,
-          "end": 65.899
+          "start": 70.837,
+          "end": 71.237
         },
         {
           "text": "said",
-          "start": 65.912,
-          "end": 66.118
+          "start": 71.25,
+          "end": 71.443
         },
         {
           "text": "the",
-          "start": 66.131,
-          "end": 66.221
+          "start": 71.456,
+          "end": 71.546
         },
         {
           "text": "government",
-          "start": 66.234,
-          "end": 66.659
+          "start": 71.559,
+          "end": 71.984
         },
         {
-          "text": "holds",
-          "start": 66.672,
-          "end": 66.93
+          "text": "held",
+          "start": 71.997,
+          "end": 72.268
         },
         {
           "text": "only",
-          "start": 66.943,
-          "end": 67.213
+          "start": 72.281,
+          "end": 72.539
         },
         {
           "text": "circumstantial",
-          "start": 67.226,
-          "end": 68.103
+          "start": 72.551,
+          "end": 73.415
         },
         {
           "text": "evidence",
-          "start": 68.116,
-          "end": 68.657
+          "start": 73.428,
+          "end": 73.969
         }
       ]
     },
     {
       "id": "seg12",
       "scene": "outro",
-      "start": 69.181,
-      "end": 74.046,
+      "start": 74.509,
+      "end": 82.738,
       "pause_after": 1.0,
-      "gain_db": -1.0,
+      "gain_db": -0.6,
       "words": [
         {
           "text": "Most",
-          "start": 69.1,
-          "end": 69.461
+          "start": 74.429,
+          "end": 74.802
         },
         {
           "text": "accounts",
-          "start": 69.473,
-          "end": 69.834
+          "start": 74.815,
+          "end": 75.292
+        },
+        {
+          "text": "including",
+          "start": 75.498,
+          "end": 75.975
+        },
+        {
+          "text": "a",
+          "start": 75.988,
+          "end": 76.052
+        },
+        {
+          "text": "British",
+          "start": 76.065,
+          "end": 76.426
+        },
+        {
+          "text": "inquiry",
+          "start": 76.439,
+          "end": 77.032
+        },
+        {
+          "text": "of",
+          "start": 77.045,
+          "end": 77.148
+        },
+        {
+          "text": "nineteen",
+          "start": 77.161,
+          "end": 77.637
+        },
+        {
+          "text": "forty-six",
+          "start": 77.65,
+          "end": 78.398
         },
         {
           "text": "place",
-          "start": 69.847,
-          "end": 70.131
+          "start": 78.591,
+          "end": 78.874
         },
         {
           "text": "his",
-          "start": 70.144,
-          "end": 70.298
+          "start": 78.887,
+          "end": 79.055
         },
         {
           "text": "death",
-          "start": 70.311,
-          "end": 70.62
+          "start": 79.068,
+          "end": 79.39
         },
         {
           "text": "in",
-          "start": 70.633,
-          "end": 70.762
+          "start": 79.403,
+          "end": 79.532
         },
         {
           "text": "Taipei",
-          "start": 70.775,
-          "end": 71.484
+          "start": 79.545,
+          "end": 80.176
         },
         {
           "text": "Yet",
-          "start": 72.375,
-          "end": 72.594
+          "start": 81.067,
+          "end": 81.286
         },
         {
           "text": "the",
-          "start": 72.606,
-          "end": 72.684
+          "start": 81.299,
+          "end": 81.376
         },
         {
           "text": "dispute",
-          "start": 72.697,
-          "end": 73.148
+          "start": 81.389,
+          "end": 81.84
         },
         {
           "text": "never",
-          "start": 73.161,
-          "end": 73.47
+          "start": 81.853,
+          "end": 82.162
         },
         {
           "text": "ended",
-          "start": 73.483,
-          "end": 73.921
+          "start": 82.175,
+          "end": 82.613
         }
       ]
     }
