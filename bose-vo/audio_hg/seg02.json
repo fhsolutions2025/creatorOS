@@ -1,0 +1,102 @@
+{
+  "id": "seg02",
+  "text": "Indian National Army के नेता सुभाष चंद्र बोस एक Japanese bomber में Manchuria के लिए सवार होते हैं।",
+  "tts": "Indian National Army के नेता सुभाष चंद्र बोस एक Japanese bomber में Manchuria के लिए सवार होते हैं।",
+  "voice": {
+    "id": "hi-IN-MadhurNeural",
+    "pitch": "+0Hz",
+    "rate": "+5%"
+  },
+  "words": [
+    {
+      "text": "Indian",
+      "start": 0.097625,
+      "end": 0.490458
+    },
+    {
+      "text": "National",
+      "start": 0.490458,
+      "end": 1.026166
+    },
+    {
+      "text": "Army",
+      "start": 1.061916,
+      "end": 1.454791
+    },
+    {
+      "text": "के",
+      "start": 1.466666,
+      "end": 1.621416
+    },
+    {
+      "text": "नेता",
+      "start": 1.621416,
+      "end": 2.002374
+    },
+    {
+      "text": "सुभाष",
+      "start": 2.002375,
+      "end": 2.514291
+    },
+    {
+      "text": "चंद्र",
+      "start": 2.514291,
+      "end": 2.847624
+    },
+    {
+      "text": "बोस",
+      "start": 2.847625,
+      "end": 3.228583
+    },
+    {
+      "text": "एक",
+      "start": 3.3,
+      "end": 3.502375
+    },
+    {
+      "text": "Japanese",
+      "start": 3.502375,
+      "end": 4.14525
+    },
+    {
+      "text": "bomber",
+      "start": 4.14525,
+      "end": 4.585708
+    },
+    {
+      "text": "में",
+      "start": 4.585708,
+      "end": 4.776166
+    },
+    {
+      "text": "Manchuria",
+      "start": 4.776208,
+      "end": 5.383333
+    },
+    {
+      "text": "के",
+      "start": 5.39525,
+      "end": 5.573833
+    },
+    {
+      "text": "लिए",
+      "start": 5.597625,
+      "end": 5.811916
+    },
+    {
+      "text": "सवार",
+      "start": 5.811916,
+      "end": 6.216666
+    },
+    {
+      "text": "होते",
+      "start": 6.216666,
+      "end": 6.561916
+    },
+    {
+      "text": "हैं",
+      "start": 6.585708,
+      "end": 7.347624
+    }
+  ]
+}

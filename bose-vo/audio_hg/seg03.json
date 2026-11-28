@@ -1,0 +1,67 @@
+{
+  "id": "seg03",
+  "text": "उसी दोपहर, Taiwan के Taihoku में plane crash हो जाता है।",
+  "tts": "उसी दोपहर, Taiwan के Tie-hoku में plane crash हो जाता है।",
+  "voice": {
+    "id": "hi-IN-MadhurNeural",
+    "pitch": "+0Hz",
+    "rate": "+5%"
+  },
+  "words": [
+    {
+      "text": "उसी",
+      "start": 0.097625,
+      "end": 0.359541
+    },
+    {
+      "text": "दोपहर",
+      "start": 0.359541,
+      "end": 0.847624
+    },
+    {
+      "text": "Taiwan",
+      "start": 1.073791,
+      "end": 1.538082
+    },
+    {
+      "text": "के",
+      "start": 1.538083,
+      "end": 1.669041
+    },
+    {
+      "text": "Tie-hoku",
+      "start": 1.669041,
+      "end": 2.216666
+    },
+    {
+      "text": "में",
+      "start": 2.252375,
+      "end": 2.407125
+    },
+    {
+      "text": "plane",
+      "start": 2.407125,
+      "end": 2.716666
+    },
+    {
+      "text": "crash",
+      "start": 2.752375,
+      "end": 3.097625
+    },
+    {
+      "text": "हो",
+      "start": 3.097625,
+      "end": 3.2405
+    },
+    {
+      "text": "जाता",
+      "start": 3.252375,
+      "end": 3.585708
+    },
+    {
+      "text": "है",
+      "start": 3.585708,
+      "end": 3.895249
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "id": "seg11",
+  "text": "दो हज़ार सोलह में India ने Netaji की files release करनी शुरू कीं। उसी साल एक minister ने कहा, government के पास सिर्फ़ circumstantial evidence है।",
+  "tts": "दो हज़ार सोलह में India ने Netaji की files release करनी शुरू कीं। उसी साल एक minister ने कहा, government के पास सिर्फ़ circumstantial evidence है।",
+  "voice": {
+    "id": "hi-IN-MadhurNeural",
+    "pitch": "+0Hz",
+    "rate": "+5%"
+  },
+  "words": [
+    {
+      "text": "दो",
+      "start": 0.097625,
+      "end": 0.311916
+    },
+    {
+      "text": "हज़ार",
+      "start": 0.311916,
+      "end": 0.692874
+    },
+    {
+      "text": "सोलह",
+      "start": 0.692875,
+      "end": 1.05
+    },
+    {
+      "text": "में",
+      "start": 1.05,
+      "end": 1.288083
+    },
+    {
+      "text": "India",
+      "start": 1.347625,
+      "end": 1.740458
+    },
+    {
+      "text": "ने",
+      "start": 1.740458,
+      "end": 1.895208
+    },
+    {
+      "text": "Netaji",
+      "start": 1.89525,
+      "end": 2.466666
+    },
+    {
+      "text": "की",
+      "start": 2.466666,
+      "end": 2.621416
+    },
+    {
+      "text": "files",
+      "start": 2.64525,
+      "end": 3.109541
+    },
+    {
+      "text": "release",
+      "start": 3.121416,
+      "end": 3.526166
+    },
+    {
+      "text": "करनी",
+      "start": 3.526208,
+      "end": 3.847624
+    },
+    {
+      "text": "शुरू",
+      "start": 3.847625,
+      "end": 4.121416
+    },
+    {
+      "text": "कीं",
+      "start": 4.157125,
+      "end": 4.490458
+    },
+    {
+      "text": "उसी",
+      "start": 5.452375,
+      "end": 5.702375
+    },
+    {
+      "text": "साल",
+      "start": 5.702375,
+      "end": 6.047625
+    },
+    {
+      "text": "एक",
+      "start": 6.130958,
+      "end": 6.309541
+    },
+    {
+      "text": "minister",
+      "start": 6.321416,
+      "end": 6.833332
+    },
+    {
+      "text": "ने",
+      "start": 6.833333,
+      "end": 6.976208
+    },
+    {
+      "text": "कहा",
+      "start": 6.976208,
+      "end": 7.333333
+    },
+    {
+      "text": "government",
+      "start": 7.583333,
+      "end": 8.095249
+    },
+    {
+      "text": "के",
+      "start": 8.09525,
+      "end": 8.25
+    },
+    {
+      "text": "पास",
+      "start": 8.25,
+      "end": 8.630958
+    },
+    {
+      "text": "सिर्फ़",
+      "start": 8.666666,
+      "end": 9.011916
+    },
+    {
+      "text": "circumstantial",
+      "start": 9.011916,
+      "end": 10.059541
+    },
+    {
+      "text": "evidence",
+      "start": 10.119041,
+      "end": 10.583332
+    },
+    {
+      "text": "है",
+      "start": 10.59525,
+      "end": 10.928583
+    }
+  ]
+}
