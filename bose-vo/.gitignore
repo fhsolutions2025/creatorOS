@@ -4,3 +4,6 @@ bose-vo/mix*.wav
 bose-vo/__pycache__/
 build_hg/
 mix_hg.wav
+build_v/
+build_v*.log
+build_v_sheet.png

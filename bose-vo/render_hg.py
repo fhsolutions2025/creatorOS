@@ -3,7 +3,7 @@
 Render model (grammar borrowed from the Shadow Puppetry style idea): image = tonemap(lamp x hide transmission x cloth).
 Usage: render_hg.py [scene ...] | --preview T | --still scene T out.png"""
 import json, math, os, subprocess, sys
-MIXED = os.environ.get("MIXED") == "1"; OUT = os.environ.get("OUT", "build_hg")
+MIXED = os.environ.get("MIXED") == "1"; VERT = os.environ.get("VERT") == "1"; OUT = os.environ.get("OUT", "build_hg")
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 from scipy.ndimage import gaussian_filter, binary_erosion
@@ -599,6 +599,7 @@ def radar_crash(t, tg, S, dur):
         for dl in (0.0, 0.35): uu = max(0, u - dl); cv[:612] += (np.exp(-((rr - uu * 380) / 4.0) ** 2) * math.exp(-uu * 1.5))[..., None] * WARMC * 0.9
         cv[:612] += np.exp(-(rr / 60.0) ** 2)[..., None] * WARMC * 0.5 * math.exp(-u * 3)
     im = Image.fromarray(np.clip(cv, 0, 255).astype(np.uint8)); d = ImageDraw.Draw(im)
+    if VERT: return im
     d.text((1216, 44), "TAIHOKU · 18 AUG 1945", font=MONO, fill=(120, 205, 235), anchor="ra")
     st = "TRACK: IN FLIGHT" if t < tc - 1.1 else ("TRACK: DEGRADED" if t < tc else ("CONTACT LOST" if int(t * 3) % 2 == 0 or t - tc > 1.2 else ""))
     if st: d.text((1216, 70), st, font=MONOB, fill=(255, 172, 64) if t >= tc - 1.1 else (120, 205, 235), anchor="ra")
@@ -641,7 +642,7 @@ def dossier(t, tg, S, dur):
     A = lambda sid, i: TOK[sid][i][0] - S
     im = Image.fromarray(PAPER).convert("RGBA"); d = ImageDraw.Draw(im)
     BL, RD, BK = (28, 42, 110), (200, 50, 40), (36, 28, 22)
-    a_ = clamp(t / 0.5)
+    a_ = clamp(t / 0.5) if not VERT else 0
     if a_ > 0:
         hd = m_h = META["inquiries"]["heading"]; d.text((64 + 5, 36 + 4), hd, font=F_HT, fill=RD + (int(220 * a_),)); d.text((64, 36), hd, font=F_HT, fill=BK + (int(255 * a_),))
         d.rounded_rectangle((W - 330, 40, W - 40, 82), 4, outline=BK, width=2); d.text((W - 185, 61), "CASE FILE · NETAJI", font=MONOB, fill=BK, anchor="mm")
@@ -661,12 +662,12 @@ def dossier(t, tg, S, dur):
     put_stamp(im, "CRASH", BL, 270, 505, (t - A("seg07", 10)) / 0.25, 0.7); put_stamp(im, "CRASH", BL, 695, 505, (t - A("seg07", 10)) / 0.25, 0.7)
     put_stamp(im, "NO CRASH", RD, 1120, 505, (t - A("seg08", 12)) / 0.25, 0.7)
     note(im, "भाई: असहमत", 640, 175, (t - A("seg07", 15)) / 0.4, 0.07, F_PLS)
-    note(im, "Taiwan: no record", 1160, 215, (t - A("seg08", 14)) / 0.4, -0.08, F_PLS)
+    note(im, "Taiwan: no record", 1100 if VERT else 1160, 215, (t - A("seg08", 14)) / 0.4, -0.08, F_PLS)
     pr = (t - A("seg08", 25)) / 0.2
     if pr > 0:
         sh = int(8 * math.exp(-(t - A("seg08", 25)) * 9) * math.sin(t * 80)) if pr < 3 else 0
         put_stamp(im, "REJECTED", BK, 1000 + sh, 400, pr, 1.25)
-    ov = ImageDraw.Draw(im); ov.rectangle((0, 620, W, H), fill=(26, 20, 16, 255)); ov.line((0, 620, W, 620), fill=(200, 140, 56, 255), width=3)
+    if not VERT: ov = ImageDraw.Draw(im); ov.rectangle((0, 620, W, H), fill=(26, 20, 16, 255)); ov.line((0, 620, W, 620), fill=(200, 140, 56, 255), width=3)
     return im.convert("RGB")
 
 DIRECT = dict(crash=radar_crash, inquiries=dossier)
