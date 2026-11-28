@@ -1,13 +1,13 @@
 file,exact words,start_s,end_s,on-screen action
-seg01.wav,जापान ने आत्मसमर्पण कर दिया है। लेकिन एक आदमी अब भी निकल भागने की कोशिश में है।,0.00,7.85,Dark title card; heading letters rise in; low drone.
-seg02.wav,भारतीय राष्ट्रीय सेना के नेता सुभाष चंद्र बोस एक जापानी बमवर्षक विमान में मंचूरिया के लिए सवार होते हैं।,8.45,16.51,Subtitle appears; route line starts drawing Saigon-Taipei-Dairen on stylised map.
-seg03.wav,"जापान के कब्ज़े वाले ताइवान के ताइहोकू में, उसी दोपहर विमान दुर्घटनाग्रस्त हो जाता है।",17.01,23.60,Map marker pulses at Taipei; roar and crackle SFX on the word 'crashes'.
-seg04.wav,"बुरी तरह झुलसे बोस को सैन्य अस्पताल ले जाया जाता है। अधिकांश विवरणों के अनुसार, रात तक उनकी मृत्यु हो चुकी थी।",24.00,33.89,Stat counter: 18 August 1945. Music drops to a held minor pad on 'dead'; longest pause.
-seg05.wav,जापानी रेडियो उनकी मृत्यु की घोषणा करता है। उनकी अस्थियाँ सितंबर में टोक्यो पहुँचती हैं।,34.79,42.70,Radio-crackle SFX; map pans to Tokyo marker.
-seg06.wav,पूरे भारत में संदेह फैल जाता है।,43.00,45.53,Map pans to India; scattered markers appear; tension pad.
-seg07.wav,उन्नीस सौ छप्पन और उन्नीस सौ सत्तर की जाँचें निष्कर्ष देती हैं कि वे विमान दुर्घटना में मरे। बोस के अपने भाई असहमति दर्ज कराते हैं।,46.33,57.52,"Two cards slide in (1956, 1970) with 'died in crash'; a third coral 'dissent' card on the last word."
-seg08.wav,"दो हज़ार पाँच में मुखर्जी आयोग कहता है कि वे दुर्घटना में नहीं मरे, और ताइवान के उस जवाब का हवाला देता है कि कोई दुर्घटना दर्ज नहीं हुई। सरकार इसे अस्वीकार कर देती है।",57.82,72.33,"Third card (2005, 'did not die in the crash') in gold; footer notes government rejection."
-seg09.wav,आयोग ने टोक्यो के रेंकोजी मंदिर की अस्थियों को भी उनकी नहीं माना। परिजन अब भी डीएनए जाँच माँगते हैं।,73.13,81.74,"Tokyo marker with ring pulse; bell hit as the word 'ashes' lands. Commons still of the temple, if licence allows."
-seg10.wav,फ़ैज़ाबाद के एक साधु के बारे में लंबे समय तक अफ़वाह रही कि वे बोस थे। एक आयोग को ऐसा कुछ नहीं मिला।,82.14,90.96,Faizabad marker appears; 'not established' stamp on the last clause.
-seg11.wav,दो हज़ार सोलह में भारत ने नेताजी की फ़ाइलें जारी करना शुरू किया। उसी वर्ष एक मंत्री ने कहा कि सरकार के पास केवल परिस्थितिजन्य साक्ष्य हैं।,91.66,103.01,Stat counter 100 files; card stack builds.
-seg12.wav,"अधिकांश विवरण, उन्नीस सौ छियालीस की एक ब्रिटिश जाँच समेत, उनकी मृत्यु ताइपे में बताते हैं। फिर भी विवाद कभी थमा नहीं।",103.41,113.95,Music resolves; fade out over the final pause. Source footer.
+seg01.wav,जापान ने आत्मसमर्पण कर दिया है। पर एक आदमी अब भी निकलने की कोशिश में है।,0.00,6.67,Dark title card; heading letters rise in; low drone.
+seg02.wav,भारतीय राष्ट्रीय सेना के नेता सुभाष चंद्र बोस जापानी बमवर्षक में मंचूरिया के लिए सवार होते हैं।,7.27,14.06,Subtitle appears; route line starts drawing Saigon-Taipei-Dairen on stylised map.
+seg03.wav,ताइवान के ताइहोकू में उसी दोपहर विमान गिर जाता है।,14.56,18.20,Map marker pulses at Taipei; roar and crackle SFX on the word 'crashes'.
+seg04.wav,"बुरी तरह झुलसे बोस अस्पताल पहुँचते हैं। ज़्यादातर विवरण कहते हैं, रात तक वे नहीं रहे।",18.60,26.13,Stat counter: 18 August 1945. Music drops to a held minor pad on 'dead'; longest pause.
+seg05.wav,जापानी रेडियो उनकी मृत्यु बताता है। अस्थियाँ सितंबर में टोक्यो पहुँचती हैं।,27.03,33.31,Radio-crackle SFX; map pans to Tokyo marker.
+seg06.wav,भारत भर में संदेह फैलता है।,33.61,35.73,Map pans to India; scattered markers appear; tension pad.
+seg07.wav,उन्नीस सौ छप्पन और सत्तर की जाँचें मानती हैं कि दुर्घटना में उनकी मृत्यु हुई। बोस के भाई असहमत हैं।,36.53,44.62,"Two cards slide in (1956, 1970) with 'died in crash'; a third coral 'dissent' card on the last word."
+seg08.wav,"दो हज़ार पाँच में मुखर्जी आयोग कहता है कि वे दुर्घटना में नहीं मरे, क्योंकि ताइवान के अनुसार कोई दुर्घटना दर्ज नहीं हुई। सरकार इसे ठुकराती है।",44.92,56.05,"Third card (2005, 'did not die in the crash') in gold; footer notes government rejection."
+seg09.wav,आयोग ने टोक्यो के रेंकोजी मंदिर की अस्थियों को भी उनकी नहीं माना। परिजन अब भी डीएनए जाँच माँगते हैं।,56.85,64.80,"Tokyo marker with ring pulse; bell hit as the word 'ashes' lands. Commons still of the temple, if licence allows."
+seg10.wav,फ़ैज़ाबाद के एक साधु के बोस होने की अफ़वाह रही। एक आयोग को इसका कोई प्रमाण नहीं मिला।,65.20,72.37,Faizabad marker appears; 'not established' stamp on the last clause.
+seg11.wav,"दो हज़ार सोलह में भारत ने नेताजी की फ़ाइलें जारी करनी शुरू कीं। उसी साल एक मंत्री ने कहा, सरकार के पास केवल परिस्थितिजन्य साक्ष्य हैं।",73.07,83.59,Stat counter 100 files; card stack builds.
+seg12.wav,"ज़्यादातर विवरण, उन्नीस सौ छियालीस की ब्रिटिश जाँच समेत, मृत्यु ताइपे में बताते हैं। फिर भी विवाद थमा नहीं।",83.99,92.68,Music resolves; fade out over the final pause. Source footer.
